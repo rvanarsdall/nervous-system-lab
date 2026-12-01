@@ -2125,7 +2125,7 @@
           42.0,
           55.0
         ],
-        "quiz": true,
+        "quiz": false,
         "masks": []
       },
       {
@@ -5655,7 +5655,7 @@
           47.0,
           24.0
         ],
-        "quiz": true,
+        "quiz": false,
         "masks": []
       }
     ],
@@ -6561,7 +6561,7 @@
           29.0,
           59.0
         ],
-        "quiz": true,
+        "quiz": false,
         "masks": []
       }
     ],
@@ -6720,7 +6720,7 @@
   {
     "id": "horns",
     "name": "Horns",
-    "location": "Projections of spinal gray matter: dorsal, lateral, and ventral horns.",
+    "location": "The collective name for the dorsal, lateral, and ventral projections of spinal gray matter.",
     "recognize": "Identify the gray butterfly projections as a group; a single projection needs its specific horn name.",
     "decode": "Horn describes a projecting part.",
     "hook": "Horns are gray; columns are white.",

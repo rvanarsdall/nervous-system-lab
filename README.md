@@ -7,7 +7,7 @@ A separate React + TypeScript + Vite study site for BYU–Idaho BIO 264 Exam 4. 
 - Every one of the 159 bulleted checklist entries maps to a lesson in `src/data/checklist-coverage.json`.
 - 160 lessons (the checklist entries plus a retina overview), in 32 groups of 2–8 terms.
 - 314 course image views. Quiz mode uses only individually reviewed views with image-specific pins and concealed printed labels.
-- Seven overview/content terms use definition prompts rather than an ambiguous pin: meninges, olfactory nerve overview, aqueous humor, vitreous humor, endoneurium, horns, and columns.
+- Ten overview/content terms use definition prompts rather than an ambiguous pin: meninges, olfactory nerve overview, aqueous humor, vitreous humor, endoneurium, horns, columns, corpora quadrigemina, auditory ossicles, and semicircular canals.
 - Endoneurium is on the checklist but has no separate course-menu image. Its lesson states that limitation instead of inventing a specimen target.
 - All images come from the original BYU nervous system and special senses labs. No outside image search or supplemental specimens.
 - 160 generated MP3 lessons in Rob Clone, with eleven_v3 expressive delivery and speed 1.12. Playback offers 0.75–3× and preserves pitch.
