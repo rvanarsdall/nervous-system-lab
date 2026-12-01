@@ -1,0 +1,5290 @@
+[
+  {
+    "id": 4,
+    "label": "Meninges",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/coverings_brain_final.jpg",
+        "local": "course/d4b9fcfcc378.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_brain_final.jpg"
+      }
+    ],
+    "sound": "Sounds/meninges.wav",
+    "children": [
+      {
+        "id": 5,
+        "label": "Dura Mater",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/coverings_brain_final-Dura_Mater.jpg",
+            "local": "course/aede6da63eb1.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_brain_final-Dura_Mater.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/coverings_of_brain_zoom-Dura-Mater.jpg",
+            "local": "course/544604aec915.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_of_brain_zoom-Dura-Mater.jpg"
+          },
+          {
+            "label": "Illustration 3",
+            "img": "Images/dura_saggital.jpg",
+            "local": "course/799c264373fd.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/dura_saggital.jpg"
+          }
+        ],
+        "sound": "Sounds/dura_mater.wav",
+        "children": []
+      },
+      {
+        "id": 6,
+        "label": "Arachnoid Mater",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/coverings_brain_final-Arachnoid_Mater.jpg",
+            "local": "course/c430d3c9bcce.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_brain_final-Arachnoid_Mater.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/coverings_of_brain_zoom-Arachnoid-Mater.jpg",
+            "local": "course/067ea01e92c4.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_of_brain_zoom-Arachnoid-Mater.jpg"
+          },
+          {
+            "label": "Illustration 3",
+            "img": "Images/arachnoid_saggital.jpg",
+            "local": "course/44cd0c08a6bd.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/arachnoid_saggital.jpg"
+          }
+        ],
+        "sound": "Sounds/arachnoid_membrane.wav",
+        "children": []
+      },
+      {
+        "id": 7,
+        "label": "Pia Mater",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/coverings_brain_final-Pia_Mater.jpg",
+            "local": "course/02f4cbaba455.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_brain_final-Pia_Mater.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/coverings_of_brain_zoom-Pia-Mater.jpg",
+            "local": "course/3fa3aeb6db63.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_of_brain_zoom-Pia-Mater.jpg"
+          },
+          {
+            "label": "Illustration 3",
+            "img": "Images/pia_saggital.jpg",
+            "local": "course/76e6efeaedc7.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/pia_saggital.jpg"
+          }
+        ],
+        "sound": "Sounds/pia_mater.wav",
+        "children": []
+      }
+    ],
+    "kind": "nervous"
+  },
+  {
+    "id": 5,
+    "label": "Dura Mater",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/coverings_brain_final-Dura_Mater.jpg",
+        "local": "course/aede6da63eb1.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_brain_final-Dura_Mater.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/coverings_of_brain_zoom-Dura-Mater.jpg",
+        "local": "course/544604aec915.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_of_brain_zoom-Dura-Mater.jpg"
+      },
+      {
+        "label": "Illustration 3",
+        "img": "Images/dura_saggital.jpg",
+        "local": "course/799c264373fd.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/dura_saggital.jpg"
+      }
+    ],
+    "sound": "Sounds/dura_mater.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 6,
+    "label": "Arachnoid Mater",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/coverings_brain_final-Arachnoid_Mater.jpg",
+        "local": "course/c430d3c9bcce.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_brain_final-Arachnoid_Mater.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/coverings_of_brain_zoom-Arachnoid-Mater.jpg",
+        "local": "course/067ea01e92c4.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_of_brain_zoom-Arachnoid-Mater.jpg"
+      },
+      {
+        "label": "Illustration 3",
+        "img": "Images/arachnoid_saggital.jpg",
+        "local": "course/44cd0c08a6bd.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/arachnoid_saggital.jpg"
+      }
+    ],
+    "sound": "Sounds/arachnoid_membrane.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 7,
+    "label": "Pia Mater",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/coverings_brain_final-Pia_Mater.jpg",
+        "local": "course/02f4cbaba455.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_brain_final-Pia_Mater.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/coverings_of_brain_zoom-Pia-Mater.jpg",
+        "local": "course/3fa3aeb6db63.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_of_brain_zoom-Pia-Mater.jpg"
+      },
+      {
+        "label": "Illustration 3",
+        "img": "Images/pia_saggital.jpg",
+        "local": "course/76e6efeaedc7.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/pia_saggital.jpg"
+      }
+    ],
+    "sound": "Sounds/pia_mater.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 8,
+    "label": "Falx Cerebri",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/Sobo_Falx_Cerebri.jpg",
+        "local": "course/d83f4c853ef8.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobo_Falx_Cerebri.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/Falx Cerebri 2.jpg",
+        "local": "course/f932dca70c24.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Falx%20Cerebri%202.jpg"
+      }
+    ],
+    "sound": "Sounds/falx_cerebri.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 9,
+    "label": "Falx Cerebelli",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Sobo_Falx_Cerebelli.jpg",
+        "local": "course/58e7225f7227.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobo_Falx_Cerebelli.jpg"
+      }
+    ],
+    "sound": "Sounds/falx_cerebelli.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 10,
+    "label": "Tentorium Cerebelli",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/Soboto_Tentorium_Cerebelli.jpg",
+        "local": "course/93cb5ae93698.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto_Tentorium_Cerebelli.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/Tentorium-Cerebelli2i.jpg",
+        "local": "course/822187e364bd.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Tentorium-Cerebelli2i.jpg"
+      }
+    ],
+    "sound": "Sounds/tentorium_cerebelli.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 11,
+    "label": "Dural Sinus",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/Sobo_Dural_Sinus.jpg",
+        "local": "course/3e26b8f3b553.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobo_Dural_Sinus.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/coverings_brain_final-Dural_Sinus.jpg",
+        "local": "course/54026d635635.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_brain_final-Dural_Sinus.jpg"
+      },
+      {
+        "label": "Illustration 3",
+        "img": "Images/coverings_of_brain_zoom-Dural-Sinus.jpg",
+        "local": "course/eb805ad98286.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/coverings_of_brain_zoom-Dural-Sinus.jpg"
+      },
+      {
+        "label": "Illustration 4",
+        "img": "Images/Sobo_superior-brain_dural-sinus.jpg",
+        "local": "course/c688a8086ba2.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobo_superior-brain_dural-sinus.jpg"
+      }
+    ],
+    "sound": "Sounds/dural_sinus.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 12,
+    "label": "Vertebral Arteries",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/Grey_Brain_VertArt.jpg",
+        "local": "course/ac0818fba61a.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Grey_Brain_VertArt.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/vertebral_arteries_turner.jpg",
+        "local": "course/ce73ffd6fe69.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/vertebral_arteries_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/vertebral_arteries.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 13,
+    "label": "Basilar Artery",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/Grey_Brain_Basilar.jpg",
+        "local": "course/60f6d5bb5177.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Grey_Brain_Basilar.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/Basilar_Artery_turner.jpg",
+        "local": "course/859ade19c3f6.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Basilar_Artery_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/basilar_artery.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 14,
+    "label": "Internal Carotid Arteries",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/Grey_Brain_internal_carodtid.jpg",
+        "local": "course/c24e6b99b0a0.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Grey_Brain_internal_carodtid.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/internal_carotid_turner.jpg",
+        "local": "course/c7852b51aff8.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/internal_carotid_turner.jpg"
+      },
+      {
+        "label": "Illustration 3",
+        "img": "Images/Internal-Carotid2.jpg",
+        "local": "course/4196aa17647f.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Internal-Carotid2.jpg"
+      }
+    ],
+    "sound": "Sounds/internal_carotid_arteries.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 15,
+    "label": "Arterial Circle (Circle of Willis)",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/Grey_Brain_arterialcircle.jpg",
+        "local": "course/5c3ab3195f41.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Grey_Brain_arterialcircle.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/Arterial_Circle_turner.jpg",
+        "local": "course/5d57472d16f2.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Arterial_Circle_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/arterial_circle.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 16,
+    "label": "Ventricles of the Brain",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/ventricles.gif",
+        "local": "course/92ccbdfb6212.gif",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/ventricles.gif"
+      }
+    ],
+    "children": [
+      {
+        "id": 17,
+        "label": "Lateral Ventricles",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/Lateral-Ventricle-gif.gif",
+            "local": "course/8562df08cbc1.gif",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Lateral-Ventricle-gif.gif"
+          }
+        ],
+        "sound": "Sounds/lateral_ventricles.wav",
+        "children": []
+      },
+      {
+        "id": 18,
+        "label": "Third Ventricle",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/third_ventricle.gif",
+            "local": "course/8aed21d22421.gif",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/third_ventricle.gif"
+          }
+        ],
+        "sound": "Sounds/third_ventricle.wav",
+        "children": []
+      },
+      {
+        "id": 19,
+        "label": "Fourth Ventricle",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/fourth_ventricle.gif",
+            "local": "course/f717e566ec9b.gif",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/fourth_ventricle.gif"
+          }
+        ],
+        "sound": "Sounds/fourth_ventricle.wav",
+        "children": []
+      },
+      {
+        "id": 20,
+        "label": "Cerebral Aqueduct",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/cerebral_aqueduct.gif",
+            "local": "course/9696d35084c7.gif",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/cerebral_aqueduct.gif"
+          }
+        ],
+        "sound": "Sounds/cerebral_aqueduct.wav",
+        "children": []
+      },
+      {
+        "id": 21,
+        "label": "Choroid Plexus",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Photo Example 1",
+            "img": "Images/Choroid-Plexus1.jpg",
+            "local": "course/b4419d3fadef.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Choroid-Plexus1.jpg"
+          },
+          {
+            "label": "Photo Example 2",
+            "img": "Images/Choroid-Plexus2.jpg",
+            "local": "course/ddc1e9aedd54.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Choroid-Plexus2.jpg"
+          },
+          {
+            "label": "Photo Example 3",
+            "img": "Images/Choroid-Plexus3.jpg",
+            "local": "course/96e07112e866.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Choroid-Plexus3.jpg"
+          }
+        ],
+        "sound": "Sounds/choroid_plexus.wav",
+        "children": []
+      },
+      {
+        "id": 22,
+        "label": "Septum Pellucidum",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration",
+            "img": "Images/septum_pellucidum_Sobotta.jpg",
+            "local": "course/c13c76acb365.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/septum_pellucidum_Sobotta.jpg"
+          },
+          {
+            "label": "Photo Closeup",
+            "img": "Images/Septum-Pellucidum-closeup.jpg",
+            "local": "course/b570b58b8e18.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Septum-Pellucidum-closeup.jpg"
+          }
+        ],
+        "sound": "Sounds/septum_pellucidum.wav",
+        "children": []
+      }
+    ],
+    "kind": "nervous"
+  },
+  {
+    "id": 17,
+    "label": "Lateral Ventricles",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Lateral-Ventricle-gif.gif",
+        "local": "course/8562df08cbc1.gif",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Lateral-Ventricle-gif.gif"
+      }
+    ],
+    "sound": "Sounds/lateral_ventricles.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 18,
+    "label": "Third Ventricle",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/third_ventricle.gif",
+        "local": "course/8aed21d22421.gif",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/third_ventricle.gif"
+      }
+    ],
+    "sound": "Sounds/third_ventricle.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 19,
+    "label": "Fourth Ventricle",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/fourth_ventricle.gif",
+        "local": "course/f717e566ec9b.gif",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/fourth_ventricle.gif"
+      }
+    ],
+    "sound": "Sounds/fourth_ventricle.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 20,
+    "label": "Cerebral Aqueduct",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/cerebral_aqueduct.gif",
+        "local": "course/9696d35084c7.gif",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/cerebral_aqueduct.gif"
+      }
+    ],
+    "sound": "Sounds/cerebral_aqueduct.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 21,
+    "label": "Choroid Plexus",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Photo Example 1",
+        "img": "Images/Choroid-Plexus1.jpg",
+        "local": "course/b4419d3fadef.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Choroid-Plexus1.jpg"
+      },
+      {
+        "label": "Photo Example 2",
+        "img": "Images/Choroid-Plexus2.jpg",
+        "local": "course/ddc1e9aedd54.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Choroid-Plexus2.jpg"
+      },
+      {
+        "label": "Photo Example 3",
+        "img": "Images/Choroid-Plexus3.jpg",
+        "local": "course/96e07112e866.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Choroid-Plexus3.jpg"
+      }
+    ],
+    "sound": "Sounds/choroid_plexus.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 22,
+    "label": "Septum Pellucidum",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration",
+        "img": "Images/septum_pellucidum_Sobotta.jpg",
+        "local": "course/c13c76acb365.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/septum_pellucidum_Sobotta.jpg"
+      },
+      {
+        "label": "Photo Closeup",
+        "img": "Images/Septum-Pellucidum-closeup.jpg",
+        "local": "course/b570b58b8e18.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Septum-Pellucidum-closeup.jpg"
+      }
+    ],
+    "sound": "Sounds/septum_pellucidum.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 24,
+    "label": "Cerebrum",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Top",
+        "img": "Images/Sobotta-cerebrum-top.jpg",
+        "local": "course/bddc88df0fee.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-cerebrum-top.jpg"
+      },
+      {
+        "label": "Medial",
+        "img": "Images/Sobotta-Brain-Hemspherei.jpg",
+        "local": "course/8a29b87da865.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Hemspherei.jpg"
+      },
+      {
+        "label": "Inferior",
+        "img": "Images/Sobotta-cerebrum-Inferior.jpg",
+        "local": "course/02f3cff60b35.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-cerebrum-Inferior.jpg"
+      }
+    ],
+    "children": [
+      {
+        "id": 25,
+        "label": "Cerebral Hemispheres",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Left Hemisphere Top",
+            "img": "Images/Soboto--brain_top_left.jpg",
+            "local": "course/003294fd47ed.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto--brain_top_left.jpg"
+          },
+          {
+            "label": "Right Hemisphere Top",
+            "img": "Images/Soboto--brain_top_right.jpg",
+            "local": "course/19e619375b26.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto--brain_top_right.jpg"
+          },
+          {
+            "label": "Medial View Left Hemisphere",
+            "img": "Images/Sobotta-Brain-Hemspherei.jpg",
+            "local": "course/8a29b87da865.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Hemspherei.jpg"
+          },
+          {
+            "label": "Lateral View Right Hemisphere",
+            "img": "Images/right-hemiphsere-cad.jpg",
+            "local": "course/b62af3bb8467.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/right-hemiphsere-cad.jpg"
+          }
+        ],
+        "sound": "Sounds/cerebral_hemispheres.wav",
+        "children": []
+      },
+      {
+        "id": 26,
+        "label": "Gyrus",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/gyri.jpg",
+            "local": "course/6e44e4709a01.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/gyri.jpg"
+          }
+        ],
+        "sound": "Sounds/gyrus.wav",
+        "children": []
+      },
+      {
+        "id": 27,
+        "label": "Sulcus",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/sulci.jpg",
+            "local": "course/aaa2005d95dd.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/sulci.jpg"
+          }
+        ],
+        "sound": "Sounds/sulcus.wav",
+        "children": []
+      },
+      {
+        "id": 28,
+        "label": "Gray Matter",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/Brain_grey_matter.jpg",
+            "local": "course/672e42ab1c92.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Brain_grey_matter.jpg"
+          }
+        ],
+        "sound": "Sounds/grey_matter.wav",
+        "children": []
+      },
+      {
+        "id": 29,
+        "label": "White Matter",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/brain_white_matter.jpg",
+            "local": "course/1b3ba0a337ff.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/brain_white_matter.jpg"
+          }
+        ],
+        "sound": "Sounds/white_matter.wav",
+        "children": []
+      },
+      {
+        "id": 30,
+        "label": "Longitudinal Fissure",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/Soboto-top-brain-long-fissure.jpg",
+            "local": "course/12dd5458e5e4.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto-top-brain-long-fissure.jpg"
+          }
+        ],
+        "sound": "Sounds/longitudinal_fissure.wav",
+        "children": []
+      },
+      {
+        "id": 31,
+        "label": "Lateral Sulcus (or Fissure)",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Lateral",
+            "img": "Images/cad_lat_fissure.jpg",
+            "local": "course/93ce24069b98.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/cad_lat_fissure.jpg"
+          },
+          {
+            "label": "3d Illustration",
+            "img": "Images/Lateral_sulcus.gif",
+            "local": "course/2af79d1aad8a.gif",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Lateral_sulcus.gif"
+          }
+        ],
+        "sound": "Sounds/lateral_sulcus.wav",
+        "children": []
+      },
+      {
+        "id": 32,
+        "label": "Parietooccipital Sulcus",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/Sobotta-parietooccip-Hemi.jpg",
+            "local": "course/54981faca827.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-parietooccip-Hemi.jpg"
+          }
+        ],
+        "sound": "Sounds/parietooccipital_sulcus.wav",
+        "children": []
+      },
+      {
+        "id": 33,
+        "label": "Frontal Lobe",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Top",
+            "img": "Images/Soboto-top-Frontal.jpg",
+            "local": "course/f36444f65a00.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto-top-Frontal.jpg"
+          },
+          {
+            "label": "Right Lateral",
+            "img": "Images/Cadaver-frontal-lateral.jpg",
+            "local": "course/981888ab4782.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cadaver-frontal-lateral.jpg"
+          }
+        ],
+        "sound": "Sounds/frontal_lobe.wav",
+        "children": []
+      },
+      {
+        "id": 34,
+        "label": "Precentral Gyrus",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Top",
+            "img": "Images/Soboto-top-pre-central.jpg",
+            "local": "course/439d03aa5143.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto-top-pre-central.jpg"
+          },
+          {
+            "label": "Right Lateral",
+            "img": "Images/Cadaver-pre-central-gyrus.jpg",
+            "local": "course/9b7297fce596.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cadaver-pre-central-gyrus.jpg"
+          }
+        ],
+        "sound": "Sounds/precentral_gyrus.wav",
+        "children": []
+      },
+      {
+        "id": 35,
+        "label": "Central Sulcus",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Top",
+            "img": "Images/Soboto-top-central-sulcus.jpg",
+            "local": "course/8992e507904b.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto-top-central-sulcus.jpg"
+          },
+          {
+            "label": "Right Lateral",
+            "img": "Images/Cadaver-Brain-central-sulcus.jpg",
+            "local": "course/3700cb19a021.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cadaver-Brain-central-sulcus.jpg"
+          }
+        ],
+        "sound": "Sounds/central_sulcus.wav",
+        "children": []
+      },
+      {
+        "id": 36,
+        "label": "Postcentral Gyrus",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Top",
+            "img": "Images/Soboto-top-post-central.jpg",
+            "local": "course/b123ff8ffedf.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto-top-post-central.jpg"
+          },
+          {
+            "label": "Right Lateral",
+            "img": "Images/Cadaver-Brain-post-central.jpg",
+            "local": "course/6d0d7f00a687.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cadaver-Brain-post-central.jpg"
+          }
+        ],
+        "sound": "Sounds/postcentral_gyrus.wav",
+        "children": []
+      },
+      {
+        "id": 37,
+        "label": "Parietal Lobe",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Top",
+            "img": "Images/Soboto-top-parietal.jpg",
+            "local": "course/92e808540058.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto-top-parietal.jpg"
+          },
+          {
+            "label": "Right Lateral",
+            "img": "Images/Cadaver-parietal_lat.jpg",
+            "local": "course/1c82ce5a45cf.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cadaver-parietal_lat.jpg"
+          }
+        ],
+        "sound": "Sounds/parietal_lobe.wav",
+        "children": []
+      },
+      {
+        "id": 38,
+        "label": "Temporal Lobe",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Right Lateral",
+            "img": "Images/cadaver_temporal_lat.jpg",
+            "local": "course/28ac3592657e.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/cadaver_temporal_lat.jpg"
+          },
+          {
+            "label": "Inferior",
+            "img": "Images/Sobotta-Brain-Inferior-temporal.jpg",
+            "local": "course/d45ac32b6c6a.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior-temporal.jpg"
+          }
+        ],
+        "sound": "Sounds/temporal_lobe.wav",
+        "children": []
+      },
+      {
+        "id": 39,
+        "label": "Occipital Lobe",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Top",
+            "img": "Images/Soboto-top-occipital.jpg",
+            "local": "course/aebacd4354ac.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto-top-occipital.jpg"
+          },
+          {
+            "label": "Right Lateral",
+            "img": "Images/Cadaver-temporal_lat.jpg",
+            "local": "course/e97483988280.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cadaver-temporal_lat.jpg"
+          }
+        ],
+        "sound": "Sounds/occipital_lobe.wav",
+        "children": []
+      }
+    ],
+    "kind": "nervous"
+  },
+  {
+    "id": 25,
+    "label": "Cerebral Hemispheres",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Left Hemisphere Top",
+        "img": "Images/Soboto--brain_top_left.jpg",
+        "local": "course/003294fd47ed.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto--brain_top_left.jpg"
+      },
+      {
+        "label": "Right Hemisphere Top",
+        "img": "Images/Soboto--brain_top_right.jpg",
+        "local": "course/19e619375b26.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto--brain_top_right.jpg"
+      },
+      {
+        "label": "Medial View Left Hemisphere",
+        "img": "Images/Sobotta-Brain-Hemspherei.jpg",
+        "local": "course/8a29b87da865.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Hemspherei.jpg"
+      },
+      {
+        "label": "Lateral View Right Hemisphere",
+        "img": "Images/right-hemiphsere-cad.jpg",
+        "local": "course/b62af3bb8467.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/right-hemiphsere-cad.jpg"
+      }
+    ],
+    "sound": "Sounds/cerebral_hemispheres.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 26,
+    "label": "Gyrus",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/gyri.jpg",
+        "local": "course/6e44e4709a01.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/gyri.jpg"
+      }
+    ],
+    "sound": "Sounds/gyrus.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 27,
+    "label": "Sulcus",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/sulci.jpg",
+        "local": "course/aaa2005d95dd.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/sulci.jpg"
+      }
+    ],
+    "sound": "Sounds/sulcus.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 28,
+    "label": "Gray Matter",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Brain_grey_matter.jpg",
+        "local": "course/672e42ab1c92.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Brain_grey_matter.jpg"
+      }
+    ],
+    "sound": "Sounds/grey_matter.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 29,
+    "label": "White Matter",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/brain_white_matter.jpg",
+        "local": "course/1b3ba0a337ff.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/brain_white_matter.jpg"
+      }
+    ],
+    "sound": "Sounds/white_matter.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 30,
+    "label": "Longitudinal Fissure",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Soboto-top-brain-long-fissure.jpg",
+        "local": "course/12dd5458e5e4.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto-top-brain-long-fissure.jpg"
+      }
+    ],
+    "sound": "Sounds/longitudinal_fissure.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 31,
+    "label": "Lateral Sulcus (or Fissure)",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Lateral",
+        "img": "Images/cad_lat_fissure.jpg",
+        "local": "course/93ce24069b98.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/cad_lat_fissure.jpg"
+      },
+      {
+        "label": "3d Illustration",
+        "img": "Images/Lateral_sulcus.gif",
+        "local": "course/2af79d1aad8a.gif",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Lateral_sulcus.gif"
+      }
+    ],
+    "sound": "Sounds/lateral_sulcus.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 32,
+    "label": "Parietooccipital Sulcus",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Sobotta-parietooccip-Hemi.jpg",
+        "local": "course/54981faca827.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-parietooccip-Hemi.jpg"
+      }
+    ],
+    "sound": "Sounds/parietooccipital_sulcus.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 33,
+    "label": "Frontal Lobe",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Top",
+        "img": "Images/Soboto-top-Frontal.jpg",
+        "local": "course/f36444f65a00.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto-top-Frontal.jpg"
+      },
+      {
+        "label": "Right Lateral",
+        "img": "Images/Cadaver-frontal-lateral.jpg",
+        "local": "course/981888ab4782.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cadaver-frontal-lateral.jpg"
+      }
+    ],
+    "sound": "Sounds/frontal_lobe.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 34,
+    "label": "Precentral Gyrus",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Top",
+        "img": "Images/Soboto-top-pre-central.jpg",
+        "local": "course/439d03aa5143.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto-top-pre-central.jpg"
+      },
+      {
+        "label": "Right Lateral",
+        "img": "Images/Cadaver-pre-central-gyrus.jpg",
+        "local": "course/9b7297fce596.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cadaver-pre-central-gyrus.jpg"
+      }
+    ],
+    "sound": "Sounds/precentral_gyrus.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 35,
+    "label": "Central Sulcus",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Top",
+        "img": "Images/Soboto-top-central-sulcus.jpg",
+        "local": "course/8992e507904b.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto-top-central-sulcus.jpg"
+      },
+      {
+        "label": "Right Lateral",
+        "img": "Images/Cadaver-Brain-central-sulcus.jpg",
+        "local": "course/3700cb19a021.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cadaver-Brain-central-sulcus.jpg"
+      }
+    ],
+    "sound": "Sounds/central_sulcus.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 36,
+    "label": "Postcentral Gyrus",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Top",
+        "img": "Images/Soboto-top-post-central.jpg",
+        "local": "course/b123ff8ffedf.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto-top-post-central.jpg"
+      },
+      {
+        "label": "Right Lateral",
+        "img": "Images/Cadaver-Brain-post-central.jpg",
+        "local": "course/6d0d7f00a687.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cadaver-Brain-post-central.jpg"
+      }
+    ],
+    "sound": "Sounds/postcentral_gyrus.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 37,
+    "label": "Parietal Lobe",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Top",
+        "img": "Images/Soboto-top-parietal.jpg",
+        "local": "course/92e808540058.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto-top-parietal.jpg"
+      },
+      {
+        "label": "Right Lateral",
+        "img": "Images/Cadaver-parietal_lat.jpg",
+        "local": "course/1c82ce5a45cf.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cadaver-parietal_lat.jpg"
+      }
+    ],
+    "sound": "Sounds/parietal_lobe.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 38,
+    "label": "Temporal Lobe",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Right Lateral",
+        "img": "Images/cadaver_temporal_lat.jpg",
+        "local": "course/28ac3592657e.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/cadaver_temporal_lat.jpg"
+      },
+      {
+        "label": "Inferior",
+        "img": "Images/Sobotta-Brain-Inferior-temporal.jpg",
+        "local": "course/d45ac32b6c6a.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior-temporal.jpg"
+      }
+    ],
+    "sound": "Sounds/temporal_lobe.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 39,
+    "label": "Occipital Lobe",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Top",
+        "img": "Images/Soboto-top-occipital.jpg",
+        "local": "course/aebacd4354ac.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Soboto-top-occipital.jpg"
+      },
+      {
+        "label": "Right Lateral",
+        "img": "Images/Cadaver-temporal_lat.jpg",
+        "local": "course/e97483988280.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cadaver-temporal_lat.jpg"
+      }
+    ],
+    "sound": "Sounds/occipital_lobe.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 40,
+    "label": "Cerebellum",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Inferior",
+        "img": "Images/Sobotta-Brain-Inferior-cerebellum.jpg",
+        "local": "course/82e59e361b12.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior-cerebellum.jpg"
+      },
+      {
+        "label": "Medial",
+        "img": "Images/Sobotta-Brain-Hemi-cerebellum.jpg",
+        "local": "course/048bf5fbe60a.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Hemi-cerebellum.jpg"
+      },
+      {
+        "label": "Lateral",
+        "img": "Images/Cadaver_cerebellum_lateral.jpg",
+        "local": "course/0eb780eb4c02.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cadaver_cerebellum_lateral.jpg"
+      }
+    ],
+    "sound": "Sounds/cerebellum.wav",
+    "children": [
+      {
+        "id": 41,
+        "label": "Cerebellar Hemisphere",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Right Hemiphere",
+            "img": "Images/Sobotta-Brain-Inferior-cereb-right.jpg",
+            "local": "course/ea812a5b7dab.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior-cereb-right.jpg"
+          },
+          {
+            "label": "Left Hemisphere",
+            "img": "Images/Sobotta-Brain-Inferior-cereb-left.jpg",
+            "local": "course/3d3d235afa34.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior-cereb-left.jpg"
+          }
+        ],
+        "sound": "Sounds/cerebellar_hemisphere.wav",
+        "children": []
+      },
+      {
+        "id": 42,
+        "label": "Vermis",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/Cerebellar_vermis_animation.gif",
+            "local": "course/1309f990536d.gif",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cerebellar_vermis_animation.gif"
+          }
+        ],
+        "children": []
+      },
+      {
+        "id": 43,
+        "label": "Arbor Vitae",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Medial View",
+            "img": "Images/Sobotta-arborvitae-Hemi.jpg",
+            "local": "course/987a382adcfd.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-arborvitae-Hemi.jpg"
+          },
+          {
+            "label": "Illustration",
+            "img": "Images/Arbor_Vitae_red.png",
+            "local": "course/0c2ad1debacb.png",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Arbor_Vitae_red.png"
+          }
+        ],
+        "sound": "Sounds/arbor_vitae.wav",
+        "children": []
+      }
+    ],
+    "kind": "nervous"
+  },
+  {
+    "id": 41,
+    "label": "Cerebellar Hemisphere",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Right Hemiphere",
+        "img": "Images/Sobotta-Brain-Inferior-cereb-right.jpg",
+        "local": "course/ea812a5b7dab.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior-cereb-right.jpg"
+      },
+      {
+        "label": "Left Hemisphere",
+        "img": "Images/Sobotta-Brain-Inferior-cereb-left.jpg",
+        "local": "course/3d3d235afa34.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior-cereb-left.jpg"
+      }
+    ],
+    "sound": "Sounds/cerebellar_hemisphere.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 42,
+    "label": "Vermis",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Cerebellar_vermis_animation.gif",
+        "local": "course/1309f990536d.gif",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Cerebellar_vermis_animation.gif"
+      }
+    ],
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 43,
+    "label": "Arbor Vitae",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Medial View",
+        "img": "Images/Sobotta-arborvitae-Hemi.jpg",
+        "local": "course/987a382adcfd.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-arborvitae-Hemi.jpg"
+      },
+      {
+        "label": "Illustration",
+        "img": "Images/Arbor_Vitae_red.png",
+        "local": "course/0c2ad1debacb.png",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Arbor_Vitae_red.png"
+      }
+    ],
+    "sound": "Sounds/arbor_vitae.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 44,
+    "label": "Corpus Callosum",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Sobotta-corpus-callosum-Hemi.jpg",
+        "local": "course/c68e7769291e.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-corpus-callosum-Hemi.jpg"
+      }
+    ],
+    "sound": "Sounds/corpus_callosum.wav",
+    "children": [
+      {
+        "id": 45,
+        "label": "Genu",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/Sobotta-Brain-Hemi-Genu.jpg",
+            "local": "course/4858e4bea520.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Hemi-Genu.jpg"
+          }
+        ],
+        "sound": "Sounds/genu.wav",
+        "children": []
+      },
+      {
+        "id": 46,
+        "label": "Splenium",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/Sobotta-Brain-Hemi-splenium.jpg",
+            "local": "course/b75815539e90.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Hemi-splenium.jpg"
+          }
+        ],
+        "sound": "Sounds/splenium.wav",
+        "children": []
+      }
+    ],
+    "kind": "nervous"
+  },
+  {
+    "id": 45,
+    "label": "Genu",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Sobotta-Brain-Hemi-Genu.jpg",
+        "local": "course/4858e4bea520.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Hemi-Genu.jpg"
+      }
+    ],
+    "sound": "Sounds/genu.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 46,
+    "label": "Splenium",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Sobotta-Brain-Hemi-splenium.jpg",
+        "local": "course/b75815539e90.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Hemi-splenium.jpg"
+      }
+    ],
+    "sound": "Sounds/splenium.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 47,
+    "label": "Diencephalon",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Medial View",
+        "img": "Images/Sobotta-Brain-Hemi-diencephalon.jpg",
+        "local": "course/5dc8e8acffa5.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Hemi-diencephalon.jpg"
+      },
+      {
+        "label": "Top of Brainstem",
+        "img": "Images/dienceph-on-top-brainstem.jpg",
+        "local": "course/2a24983b2b99.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/dienceph-on-top-brainstem.jpg"
+      },
+      {
+        "label": "Animation",
+        "img": "Images/diencephalon.gif",
+        "local": "course/81030e5cf993.gif",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/diencephalon.gif"
+      }
+    ],
+    "sound": "Sounds/diencephalon.wav",
+    "children": [
+      {
+        "id": 48,
+        "label": "Thalamus",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Medial View",
+            "img": "Images/Sobotta-Thalamus-Hemi.jpg",
+            "local": "course/7129bb8a7096.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Thalamus-Hemi.jpg"
+          },
+          {
+            "label": "Top of Brainstem",
+            "img": "Images/Thalamus-on-Brain-stem.jpg",
+            "local": "course/c89d99f41213.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Thalamus-on-Brain-stem.jpg"
+          }
+        ],
+        "sound": "Sounds/thalamus.wav",
+        "children": [
+          {
+            "id": 49,
+            "label": "Intermediate Mass",
+            "type": "img",
+            "buttons": [
+              {
+                "img": "Images/Sobotta-Intermediate-Mass-Hemi.jpg",
+                "local": "course/ef0edc7bb59c.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Intermediate-Mass-Hemi.jpg"
+              }
+            ],
+            "sound": "Sounds/intermediate_mass.wav",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 50,
+        "label": "Hypothalamus",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/Sobotta-hypothalmus-Hemi.jpg",
+            "local": "course/f65d1b51c233.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-hypothalmus-Hemi.jpg"
+          }
+        ],
+        "sound": "Sounds/hypothalamus.wav",
+        "children": [
+          {
+            "id": 51,
+            "label": "Mammillary Body",
+            "type": "img",
+            "buttons": [
+              {
+                "label": "Medial",
+                "img": "Images/Sobotta-Mamillary-Body-Hemi.jpg",
+                "local": "course/3752b68aa9f2.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Mamillary-Body-Hemi.jpg"
+              },
+              {
+                "label": "Inferior",
+                "img": "Images/Sobotta-Brain-Inferior_mamillary.jpg",
+                "local": "course/fa050d577975.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior_mamillary.jpg"
+              },
+              {
+                "label": "Illustration",
+                "img": "Images/Brainstem_ventral_mamillary.jpg",
+                "local": "course/e740b0f83b4d.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Brainstem_ventral_mamillary.jpg"
+              }
+            ],
+            "sound": "Sounds/mammilary_body.wav",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 52,
+        "label": "Fornix",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Lateral",
+            "img": "Images/Sobotta-Fornix-Hemi.jpg",
+            "local": "course/3393497f7033.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Fornix-Hemi.jpg"
+          }
+        ],
+        "sound": "Sounds/fornix.wav",
+        "children": []
+      },
+      {
+        "id": 53,
+        "label": "Pineal Body (Gland)",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Medial",
+            "img": "Images/Sobotta-pineal-Hemi.jpg",
+            "local": "course/016741ffb1ce.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-pineal-Hemi.jpg"
+          },
+          {
+            "label": "Illustration 1",
+            "img": "Images/Pituitary_pineal_glands.png",
+            "local": "course/9045554c98a1.png",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Pituitary_pineal_glands.png"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/pineal_hypo.png",
+            "local": "course/c1ee5fb2de18.png",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/pineal_hypo.png"
+          },
+          {
+            "label": "Illustration 3",
+            "img": "Images/piineal_post_brainstem.png",
+            "local": "course/89b6102b589d.png",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/piineal_post_brainstem.png"
+          }
+        ],
+        "sound": "Sounds/pineal_body.wav",
+        "children": []
+      },
+      {
+        "id": 54,
+        "label": "Pituitary Gland",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Medial",
+            "img": "Images/Sobotta-Pituitary-Hemi.jpg",
+            "local": "course/057895dd7748.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Pituitary-Hemi.jpg"
+          },
+          {
+            "label": "Inferior",
+            "img": "Images/Sobotta-Brain-Inferior-pituitary.jpg",
+            "local": "course/197504743ec0.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior-pituitary.jpg"
+          },
+          {
+            "label": "Illustrated",
+            "img": "Images/pituitary_illustrated.png",
+            "local": "course/f238dfca3b24.png",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/pituitary_illustrated.png"
+          }
+        ],
+        "sound": "Sounds/pituitary_gland.wav",
+        "children": [
+          {
+            "id": 55,
+            "label": "Infundibulum",
+            "type": "img",
+            "buttons": [
+              {
+                "label": "Medial",
+                "img": "Images/Sobotta-Infundibulum-Hemi.jpg",
+                "local": "course/91ffc2755ad2.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Infundibulum-Hemi.jpg"
+              },
+              {
+                "label": "Illustrated",
+                "img": "Images/infundibulum-illustrated.png",
+                "local": "course/d570b74c1d2b.png",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/infundibulum-illustrated.png"
+              }
+            ],
+            "sound": "Sounds/infundibulum.wav",
+            "children": []
+          }
+        ]
+      }
+    ],
+    "kind": "nervous"
+  },
+  {
+    "id": 48,
+    "label": "Thalamus",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Medial View",
+        "img": "Images/Sobotta-Thalamus-Hemi.jpg",
+        "local": "course/7129bb8a7096.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Thalamus-Hemi.jpg"
+      },
+      {
+        "label": "Top of Brainstem",
+        "img": "Images/Thalamus-on-Brain-stem.jpg",
+        "local": "course/c89d99f41213.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Thalamus-on-Brain-stem.jpg"
+      }
+    ],
+    "sound": "Sounds/thalamus.wav",
+    "children": [
+      {
+        "id": 49,
+        "label": "Intermediate Mass",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/Sobotta-Intermediate-Mass-Hemi.jpg",
+            "local": "course/ef0edc7bb59c.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Intermediate-Mass-Hemi.jpg"
+          }
+        ],
+        "sound": "Sounds/intermediate_mass.wav",
+        "children": []
+      }
+    ],
+    "kind": "nervous"
+  },
+  {
+    "id": 49,
+    "label": "Intermediate Mass",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Sobotta-Intermediate-Mass-Hemi.jpg",
+        "local": "course/ef0edc7bb59c.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Intermediate-Mass-Hemi.jpg"
+      }
+    ],
+    "sound": "Sounds/intermediate_mass.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 50,
+    "label": "Hypothalamus",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Sobotta-hypothalmus-Hemi.jpg",
+        "local": "course/f65d1b51c233.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-hypothalmus-Hemi.jpg"
+      }
+    ],
+    "sound": "Sounds/hypothalamus.wav",
+    "children": [
+      {
+        "id": 51,
+        "label": "Mammillary Body",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Medial",
+            "img": "Images/Sobotta-Mamillary-Body-Hemi.jpg",
+            "local": "course/3752b68aa9f2.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Mamillary-Body-Hemi.jpg"
+          },
+          {
+            "label": "Inferior",
+            "img": "Images/Sobotta-Brain-Inferior_mamillary.jpg",
+            "local": "course/fa050d577975.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior_mamillary.jpg"
+          },
+          {
+            "label": "Illustration",
+            "img": "Images/Brainstem_ventral_mamillary.jpg",
+            "local": "course/e740b0f83b4d.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Brainstem_ventral_mamillary.jpg"
+          }
+        ],
+        "sound": "Sounds/mammilary_body.wav",
+        "children": []
+      }
+    ],
+    "kind": "nervous"
+  },
+  {
+    "id": 51,
+    "label": "Mammillary Body",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Medial",
+        "img": "Images/Sobotta-Mamillary-Body-Hemi.jpg",
+        "local": "course/3752b68aa9f2.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Mamillary-Body-Hemi.jpg"
+      },
+      {
+        "label": "Inferior",
+        "img": "Images/Sobotta-Brain-Inferior_mamillary.jpg",
+        "local": "course/fa050d577975.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior_mamillary.jpg"
+      },
+      {
+        "label": "Illustration",
+        "img": "Images/Brainstem_ventral_mamillary.jpg",
+        "local": "course/e740b0f83b4d.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Brainstem_ventral_mamillary.jpg"
+      }
+    ],
+    "sound": "Sounds/mammilary_body.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 52,
+    "label": "Fornix",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Lateral",
+        "img": "Images/Sobotta-Fornix-Hemi.jpg",
+        "local": "course/3393497f7033.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Fornix-Hemi.jpg"
+      }
+    ],
+    "sound": "Sounds/fornix.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 53,
+    "label": "Pineal Body (Gland)",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Medial",
+        "img": "Images/Sobotta-pineal-Hemi.jpg",
+        "local": "course/016741ffb1ce.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-pineal-Hemi.jpg"
+      },
+      {
+        "label": "Illustration 1",
+        "img": "Images/Pituitary_pineal_glands.png",
+        "local": "course/9045554c98a1.png",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Pituitary_pineal_glands.png"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/pineal_hypo.png",
+        "local": "course/c1ee5fb2de18.png",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/pineal_hypo.png"
+      },
+      {
+        "label": "Illustration 3",
+        "img": "Images/piineal_post_brainstem.png",
+        "local": "course/89b6102b589d.png",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/piineal_post_brainstem.png"
+      }
+    ],
+    "sound": "Sounds/pineal_body.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 54,
+    "label": "Pituitary Gland",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Medial",
+        "img": "Images/Sobotta-Pituitary-Hemi.jpg",
+        "local": "course/057895dd7748.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Pituitary-Hemi.jpg"
+      },
+      {
+        "label": "Inferior",
+        "img": "Images/Sobotta-Brain-Inferior-pituitary.jpg",
+        "local": "course/197504743ec0.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior-pituitary.jpg"
+      },
+      {
+        "label": "Illustrated",
+        "img": "Images/pituitary_illustrated.png",
+        "local": "course/f238dfca3b24.png",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/pituitary_illustrated.png"
+      }
+    ],
+    "sound": "Sounds/pituitary_gland.wav",
+    "children": [
+      {
+        "id": 55,
+        "label": "Infundibulum",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Medial",
+            "img": "Images/Sobotta-Infundibulum-Hemi.jpg",
+            "local": "course/91ffc2755ad2.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Infundibulum-Hemi.jpg"
+          },
+          {
+            "label": "Illustrated",
+            "img": "Images/infundibulum-illustrated.png",
+            "local": "course/d570b74c1d2b.png",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/infundibulum-illustrated.png"
+          }
+        ],
+        "sound": "Sounds/infundibulum.wav",
+        "children": []
+      }
+    ],
+    "kind": "nervous"
+  },
+  {
+    "id": 55,
+    "label": "Infundibulum",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Medial",
+        "img": "Images/Sobotta-Infundibulum-Hemi.jpg",
+        "local": "course/91ffc2755ad2.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Infundibulum-Hemi.jpg"
+      },
+      {
+        "label": "Illustrated",
+        "img": "Images/infundibulum-illustrated.png",
+        "local": "course/d570b74c1d2b.png",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/infundibulum-illustrated.png"
+      }
+    ],
+    "sound": "Sounds/infundibulum.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 56,
+    "label": "Brain Stem",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration",
+        "img": "Images/Brain_sagittal_section_stem_highlighted.png",
+        "local": "course/cc528919c625.png",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Brain_sagittal_section_stem_highlighted.png"
+      },
+      {
+        "label": "Medial",
+        "img": "Images/Sobotta-Brain-Hemi-brainstem.jpg",
+        "local": "course/ecfff4a9d705.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Hemi-brainstem.jpg"
+      },
+      {
+        "label": "Inferior",
+        "img": "Images/Sobotta-Brainstem-inferior.jpg",
+        "local": "course/aae520d58cdb.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brainstem-inferior.jpg"
+      }
+    ],
+    "sound": "Sounds/brain_stem.wav",
+    "children": [
+      {
+        "id": 57,
+        "label": "Medulla Oblongata",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Medial",
+            "img": "Images/Sobotta-medulla-Hemi.jpg",
+            "local": "course/b30a6ee57720.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-medulla-Hemi.jpg"
+          },
+          {
+            "label": "Inferior",
+            "img": "Images/Sobotta-Brain-Inferior-medulla.jpg",
+            "local": "course/482f740da347.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior-medulla.jpg"
+          }
+        ],
+        "sound": "Sounds/medulla_oblongata.wav",
+        "children": []
+      },
+      {
+        "id": 58,
+        "label": "Pons",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Medial",
+            "img": "Images/Sobotta-Pons-Hemi.jpg",
+            "local": "course/2e0ee3948d31.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Pons-Hemi.jpg"
+          },
+          {
+            "label": "Inferior",
+            "img": "Images/Sobotta-Brain-Inferior-pons.jpg",
+            "local": "course/dd233f93cd52.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior-pons.jpg"
+          }
+        ],
+        "sound": "Sounds/pons.wav",
+        "children": []
+      },
+      {
+        "id": 59,
+        "label": "Midbrain",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Medial",
+            "img": "Images/Sobotta-midbrain-Hemi.jpg",
+            "local": "course/089c07732531.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-midbrain-Hemi.jpg"
+          },
+          {
+            "label": "Rotating Midbrain",
+            "img": "Images/Midbrain.gif",
+            "local": "course/5dd9a2c2d950.gif",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Midbrain.gif"
+          }
+        ],
+        "sound": "Sounds/midbrain.wav",
+        "children": [
+          {
+            "id": 60,
+            "label": "Corpora Quadrigemina",
+            "type": "img",
+            "buttons": [
+              {
+                "label": "Medial",
+                "img": "Images/Sobotta-Hem_corpora-Quadi.jpg",
+                "local": "course/9054a91677dd.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Hem_corpora-Quadi.jpg"
+              },
+              {
+                "label": "Posteior without Cerebrum",
+                "img": "Images/corpora-gray-with-thalmus.jpg",
+                "local": "course/979c28d8c30d.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/corpora-gray-with-thalmus.jpg"
+              },
+              {
+                "label": "Superior Colliculi",
+                "img": "Images/superior-colliculi-gray.jpg",
+                "local": "course/22eb48eac93d.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/superior-colliculi-gray.jpg"
+              },
+              {
+                "label": "Inferior Colliculi",
+                "img": "Images/inferior-colliculi-gray.jpg",
+                "local": "course/2c467b4a621b.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/inferior-colliculi-gray.jpg"
+              }
+            ],
+            "sound": "Sounds/corpora_quadrigemina.wav",
+            "children": []
+          }
+        ]
+      }
+    ],
+    "kind": "nervous"
+  },
+  {
+    "id": 57,
+    "label": "Medulla Oblongata",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Medial",
+        "img": "Images/Sobotta-medulla-Hemi.jpg",
+        "local": "course/b30a6ee57720.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-medulla-Hemi.jpg"
+      },
+      {
+        "label": "Inferior",
+        "img": "Images/Sobotta-Brain-Inferior-medulla.jpg",
+        "local": "course/482f740da347.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior-medulla.jpg"
+      }
+    ],
+    "sound": "Sounds/medulla_oblongata.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 58,
+    "label": "Pons",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Medial",
+        "img": "Images/Sobotta-Pons-Hemi.jpg",
+        "local": "course/2e0ee3948d31.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Pons-Hemi.jpg"
+      },
+      {
+        "label": "Inferior",
+        "img": "Images/Sobotta-Brain-Inferior-pons.jpg",
+        "local": "course/dd233f93cd52.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-Inferior-pons.jpg"
+      }
+    ],
+    "sound": "Sounds/pons.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 59,
+    "label": "Midbrain",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Medial",
+        "img": "Images/Sobotta-midbrain-Hemi.jpg",
+        "local": "course/089c07732531.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-midbrain-Hemi.jpg"
+      },
+      {
+        "label": "Rotating Midbrain",
+        "img": "Images/Midbrain.gif",
+        "local": "course/5dd9a2c2d950.gif",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Midbrain.gif"
+      }
+    ],
+    "sound": "Sounds/midbrain.wav",
+    "children": [
+      {
+        "id": 60,
+        "label": "Corpora Quadrigemina",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Medial",
+            "img": "Images/Sobotta-Hem_corpora-Quadi.jpg",
+            "local": "course/9054a91677dd.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Hem_corpora-Quadi.jpg"
+          },
+          {
+            "label": "Posteior without Cerebrum",
+            "img": "Images/corpora-gray-with-thalmus.jpg",
+            "local": "course/979c28d8c30d.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/corpora-gray-with-thalmus.jpg"
+          },
+          {
+            "label": "Superior Colliculi",
+            "img": "Images/superior-colliculi-gray.jpg",
+            "local": "course/22eb48eac93d.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/superior-colliculi-gray.jpg"
+          },
+          {
+            "label": "Inferior Colliculi",
+            "img": "Images/inferior-colliculi-gray.jpg",
+            "local": "course/2c467b4a621b.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/inferior-colliculi-gray.jpg"
+          }
+        ],
+        "sound": "Sounds/corpora_quadrigemina.wav",
+        "children": []
+      }
+    ],
+    "kind": "nervous"
+  },
+  {
+    "id": 60,
+    "label": "Corpora Quadrigemina",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Medial",
+        "img": "Images/Sobotta-Hem_corpora-Quadi.jpg",
+        "local": "course/9054a91677dd.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Hem_corpora-Quadi.jpg"
+      },
+      {
+        "label": "Posteior without Cerebrum",
+        "img": "Images/corpora-gray-with-thalmus.jpg",
+        "local": "course/979c28d8c30d.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/corpora-gray-with-thalmus.jpg"
+      },
+      {
+        "label": "Superior Colliculi",
+        "img": "Images/superior-colliculi-gray.jpg",
+        "local": "course/22eb48eac93d.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/superior-colliculi-gray.jpg"
+      },
+      {
+        "label": "Inferior Colliculi",
+        "img": "Images/inferior-colliculi-gray.jpg",
+        "local": "course/2c467b4a621b.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/inferior-colliculi-gray.jpg"
+      }
+    ],
+    "sound": "Sounds/corpora_quadrigemina.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 61,
+    "label": "Cranial Nerves",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/cranial-nerve-illustrate.png",
+        "local": "course/cf450e6e2463.png",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/cranial-nerve-illustrate.png"
+      }
+    ],
+    "children": [
+      {
+        "id": 62,
+        "label": "I. Olfactory Nerve",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-olfactory-n.jpg",
+            "local": "course/2b3d382c7161.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-olfactory-n.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-olfactory nerve-zoom.jpg",
+            "local": "course/705a80fa7264.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-olfactory%20nerve-zoom.jpg"
+          }
+        ],
+        "sound": "Sounds/olfactory_nerve.wav",
+        "children": [
+          {
+            "id": 63,
+            "label": "Olfactory Bulb",
+            "type": "img",
+            "buttons": [
+              {
+                "label": "Anterior",
+                "img": "Images/Sobotta-Brain-olf-bulb.jpg",
+                "local": "course/f50e6b2ad652.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-olf-bulb.jpg"
+              },
+              {
+                "label": "Zoom",
+                "img": "Images/Sobota-olfactorybulb-zoom.jpg",
+                "local": "course/a7a89f4be6ea.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-olfactorybulb-zoom.jpg"
+              }
+            ],
+            "sound": "Sounds/olfactory_bulb.wav",
+            "children": []
+          },
+          {
+            "id": 64,
+            "label": "Olfactory Tract",
+            "type": "img",
+            "buttons": [
+              {
+                "label": "Anterior",
+                "img": "Images/Sobotta-Brain-olf-tract.jpg",
+                "local": "course/c64183ae61e6.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-olf-tract.jpg"
+              },
+              {
+                "label": "Zoom",
+                "img": "Images/Sobota-olf tract-zoom.jpg",
+                "local": "course/3a31643e99d6.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-olf%20tract-zoom.jpg"
+              }
+            ],
+            "sound": "Sounds/olfactory_tract.wav",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 65,
+        "label": "II. Optic Nerve",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-optic.jpg",
+            "local": "course/0032671133ae.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-optic.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-optic-zoom.jpg",
+            "local": "course/78281c84e263.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-optic-zoom.jpg"
+          }
+        ],
+        "sound": "Sounds/optic_nerve.wav",
+        "children": [
+          {
+            "id": 66,
+            "label": "Optic Chiasma",
+            "type": "img",
+            "buttons": [
+              {
+                "label": "Anterior",
+                "img": "Images/Sobotta-Brain-chiasma.jpg",
+                "local": "course/d08bf017dd99.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-chiasma.jpg"
+              },
+              {
+                "label": "Zoom",
+                "img": "Images/Sobota-chiasma-zoom.jpg",
+                "local": "course/83fab6256d43.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-chiasma-zoom.jpg"
+              },
+              {
+                "label": "Illustration 1",
+                "img": "Images/Brainstem_ventral_chiasma.jpg",
+                "local": "course/5195ee5f4ce5.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Brainstem_ventral_chiasma.jpg"
+              },
+              {
+                "label": "Illustration 2",
+                "img": "Images/gray-inferior-chiasma.jpg",
+                "local": "course/9a9df64cf75c.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/gray-inferior-chiasma.jpg"
+              }
+            ],
+            "sound": "Sounds/optic_chiasma.wav",
+            "children": []
+          },
+          {
+            "id": 67,
+            "label": "Optic Tract",
+            "type": "img",
+            "buttons": [
+              {
+                "label": "Anterior",
+                "img": "Images/Sobotta-Brain-optic-tract.jpg",
+                "local": "course/6c63730b5197.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-optic-tract.jpg"
+              },
+              {
+                "label": "Zoom",
+                "img": "Images/Sobota-optic tract-zoom.jpg",
+                "local": "course/4cd66ab42aba.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-optic%20tract-zoom.jpg"
+              },
+              {
+                "label": "Illustration 1",
+                "img": "Images/Brainstem_ventral_optictract.jpg",
+                "local": "course/a30386ed8a8b.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Brainstem_ventral_optictract.jpg"
+              },
+              {
+                "label": "Illustration 2",
+                "img": "Images/optic-tract-gray.jpg",
+                "local": "course/db9aa06807ff.jpg",
+                "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/optic-tract-gray.jpg"
+              }
+            ],
+            "sound": "Sounds/optic_tract.wav",
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": 68,
+        "label": "III. Oculomotor Nerve",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-oculomotor.jpg",
+            "local": "course/41d29bdfd90e.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-oculomotor.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-oculomotor-zoom.jpg",
+            "local": "course/f2e47b91d344.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-oculomotor-zoom.jpg"
+          }
+        ],
+        "sound": "Sounds/oculomotor_nerve.wav",
+        "children": []
+      },
+      {
+        "id": 69,
+        "label": "IV. Trochlear Nerve",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-trochlear.jpg",
+            "local": "course/cf64d915d900.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-trochlear.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-trochlear-zoom.jpg",
+            "local": "course/d2262bc624c1.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-trochlear-zoom.jpg"
+          }
+        ],
+        "sound": "Sounds/trochlear_nerve.wav",
+        "children": []
+      },
+      {
+        "id": 70,
+        "label": "V. Trigeminal Nerve",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-trigeminal.jpg",
+            "local": "course/d5b892d4e534.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-trigeminal.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-trigeminal-zoom.jpg",
+            "local": "course/b69eaa15f02d.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-trigeminal-zoom.jpg"
+          }
+        ],
+        "sound": "Sounds/trigeminal_nerve.wav",
+        "children": []
+      },
+      {
+        "id": 71,
+        "label": "VI. Abducens Nerve",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-abducens.jpg",
+            "local": "course/e49d2d58c1b4.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-abducens.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-abducens-zoom.jpg",
+            "local": "course/3b0ab84bf2b0.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-abducens-zoom.jpg"
+          }
+        ],
+        "sound": "Sounds/abducens_nerve.wav",
+        "children": []
+      },
+      {
+        "id": 72,
+        "label": "VII. Facial Nerve",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-facial.jpg",
+            "local": "course/cfe02dd153ea.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-facial.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-facial-zoom.jpg",
+            "local": "course/19a62a95030b.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-facial-zoom.jpg"
+          }
+        ],
+        "sound": "Sounds/facial_nerve.wav",
+        "children": []
+      },
+      {
+        "id": 73,
+        "label": "VIII. Vestibulocochlear Nerve",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-vestibulo.jpg",
+            "local": "course/226e9cf9cb37.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-vestibulo.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-vestibulo-zoom.jpg",
+            "local": "course/86900580381d.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-vestibulo-zoom.jpg"
+          }
+        ],
+        "sound": "Sounds/vestibulocochlear_nerve.wav",
+        "children": []
+      },
+      {
+        "id": 74,
+        "label": "IX. Glossopharyngeal Nerve",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-glosso.jpg",
+            "local": "course/21d726379010.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-glosso.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-glosso-zoom.jpg",
+            "local": "course/88170c350579.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-glosso-zoom.jpg"
+          }
+        ],
+        "sound": "Sounds/glossopharyngeal_nerve.wav",
+        "children": []
+      },
+      {
+        "id": 75,
+        "label": "X. Vagus Nerve",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-vagus.jpg",
+            "local": "course/a02ba20eab28.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-vagus.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-vagus-zoom.jpg",
+            "local": "course/f242ca167063.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-vagus-zoom.jpg"
+          }
+        ],
+        "sound": "Sounds/vagus_nerve.wav",
+        "children": []
+      },
+      {
+        "id": 76,
+        "label": "XI. Accessory Nerve",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Posterior",
+            "img": "Images/Sobotta-Brain-accessory.jpg",
+            "local": "course/b28fbf60c2ae.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-accessory.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-accessory-zoom.jpg",
+            "local": "course/4453dd9c22b1.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-accessory-zoom.jpg"
+          }
+        ],
+        "sound": "Sounds/accessory_nerve.wav",
+        "children": []
+      },
+      {
+        "id": 77,
+        "label": "XII. Hypoglossal Nerve",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-hypoglossal.jpg",
+            "local": "course/b825f0e37826.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-hypoglossal.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-hypoglossal-zoom.jpg",
+            "local": "course/874fe4d17d19.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-hypoglossal-zoom.jpg"
+          }
+        ],
+        "sound": "Sounds/hypoglossal_nerve.wav",
+        "children": []
+      }
+    ],
+    "kind": "nervous"
+  },
+  {
+    "id": 62,
+    "label": "I. Olfactory Nerve",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-olfactory-n.jpg",
+        "local": "course/2b3d382c7161.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-olfactory-n.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-olfactory nerve-zoom.jpg",
+        "local": "course/705a80fa7264.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-olfactory%20nerve-zoom.jpg"
+      }
+    ],
+    "sound": "Sounds/olfactory_nerve.wav",
+    "children": [
+      {
+        "id": 63,
+        "label": "Olfactory Bulb",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-olf-bulb.jpg",
+            "local": "course/f50e6b2ad652.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-olf-bulb.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-olfactorybulb-zoom.jpg",
+            "local": "course/a7a89f4be6ea.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-olfactorybulb-zoom.jpg"
+          }
+        ],
+        "sound": "Sounds/olfactory_bulb.wav",
+        "children": []
+      },
+      {
+        "id": 64,
+        "label": "Olfactory Tract",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-olf-tract.jpg",
+            "local": "course/c64183ae61e6.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-olf-tract.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-olf tract-zoom.jpg",
+            "local": "course/3a31643e99d6.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-olf%20tract-zoom.jpg"
+          }
+        ],
+        "sound": "Sounds/olfactory_tract.wav",
+        "children": []
+      }
+    ],
+    "kind": "nervous"
+  },
+  {
+    "id": 63,
+    "label": "Olfactory Bulb",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-olf-bulb.jpg",
+        "local": "course/f50e6b2ad652.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-olf-bulb.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-olfactorybulb-zoom.jpg",
+        "local": "course/a7a89f4be6ea.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-olfactorybulb-zoom.jpg"
+      }
+    ],
+    "sound": "Sounds/olfactory_bulb.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 64,
+    "label": "Olfactory Tract",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-olf-tract.jpg",
+        "local": "course/c64183ae61e6.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-olf-tract.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-olf tract-zoom.jpg",
+        "local": "course/3a31643e99d6.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-olf%20tract-zoom.jpg"
+      }
+    ],
+    "sound": "Sounds/olfactory_tract.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 65,
+    "label": "II. Optic Nerve",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-optic.jpg",
+        "local": "course/0032671133ae.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-optic.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-optic-zoom.jpg",
+        "local": "course/78281c84e263.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-optic-zoom.jpg"
+      }
+    ],
+    "sound": "Sounds/optic_nerve.wav",
+    "children": [
+      {
+        "id": 66,
+        "label": "Optic Chiasma",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-chiasma.jpg",
+            "local": "course/d08bf017dd99.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-chiasma.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-chiasma-zoom.jpg",
+            "local": "course/83fab6256d43.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-chiasma-zoom.jpg"
+          },
+          {
+            "label": "Illustration 1",
+            "img": "Images/Brainstem_ventral_chiasma.jpg",
+            "local": "course/5195ee5f4ce5.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Brainstem_ventral_chiasma.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/gray-inferior-chiasma.jpg",
+            "local": "course/9a9df64cf75c.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/gray-inferior-chiasma.jpg"
+          }
+        ],
+        "sound": "Sounds/optic_chiasma.wav",
+        "children": []
+      },
+      {
+        "id": 67,
+        "label": "Optic Tract",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Anterior",
+            "img": "Images/Sobotta-Brain-optic-tract.jpg",
+            "local": "course/6c63730b5197.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-optic-tract.jpg"
+          },
+          {
+            "label": "Zoom",
+            "img": "Images/Sobota-optic tract-zoom.jpg",
+            "local": "course/4cd66ab42aba.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-optic%20tract-zoom.jpg"
+          },
+          {
+            "label": "Illustration 1",
+            "img": "Images/Brainstem_ventral_optictract.jpg",
+            "local": "course/a30386ed8a8b.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Brainstem_ventral_optictract.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/optic-tract-gray.jpg",
+            "local": "course/db9aa06807ff.jpg",
+            "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/optic-tract-gray.jpg"
+          }
+        ],
+        "sound": "Sounds/optic_tract.wav",
+        "children": []
+      }
+    ],
+    "kind": "nervous"
+  },
+  {
+    "id": 66,
+    "label": "Optic Chiasma",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-chiasma.jpg",
+        "local": "course/d08bf017dd99.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-chiasma.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-chiasma-zoom.jpg",
+        "local": "course/83fab6256d43.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-chiasma-zoom.jpg"
+      },
+      {
+        "label": "Illustration 1",
+        "img": "Images/Brainstem_ventral_chiasma.jpg",
+        "local": "course/5195ee5f4ce5.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Brainstem_ventral_chiasma.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/gray-inferior-chiasma.jpg",
+        "local": "course/9a9df64cf75c.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/gray-inferior-chiasma.jpg"
+      }
+    ],
+    "sound": "Sounds/optic_chiasma.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 67,
+    "label": "Optic Tract",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-optic-tract.jpg",
+        "local": "course/6c63730b5197.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-optic-tract.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-optic tract-zoom.jpg",
+        "local": "course/4cd66ab42aba.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-optic%20tract-zoom.jpg"
+      },
+      {
+        "label": "Illustration 1",
+        "img": "Images/Brainstem_ventral_optictract.jpg",
+        "local": "course/a30386ed8a8b.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Brainstem_ventral_optictract.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/optic-tract-gray.jpg",
+        "local": "course/db9aa06807ff.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/optic-tract-gray.jpg"
+      }
+    ],
+    "sound": "Sounds/optic_tract.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 68,
+    "label": "III. Oculomotor Nerve",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-oculomotor.jpg",
+        "local": "course/41d29bdfd90e.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-oculomotor.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-oculomotor-zoom.jpg",
+        "local": "course/f2e47b91d344.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-oculomotor-zoom.jpg"
+      }
+    ],
+    "sound": "Sounds/oculomotor_nerve.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 69,
+    "label": "IV. Trochlear Nerve",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-trochlear.jpg",
+        "local": "course/cf64d915d900.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-trochlear.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-trochlear-zoom.jpg",
+        "local": "course/d2262bc624c1.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-trochlear-zoom.jpg"
+      }
+    ],
+    "sound": "Sounds/trochlear_nerve.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 70,
+    "label": "V. Trigeminal Nerve",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-trigeminal.jpg",
+        "local": "course/d5b892d4e534.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-trigeminal.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-trigeminal-zoom.jpg",
+        "local": "course/b69eaa15f02d.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-trigeminal-zoom.jpg"
+      }
+    ],
+    "sound": "Sounds/trigeminal_nerve.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 71,
+    "label": "VI. Abducens Nerve",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-abducens.jpg",
+        "local": "course/e49d2d58c1b4.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-abducens.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-abducens-zoom.jpg",
+        "local": "course/3b0ab84bf2b0.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-abducens-zoom.jpg"
+      }
+    ],
+    "sound": "Sounds/abducens_nerve.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 72,
+    "label": "VII. Facial Nerve",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-facial.jpg",
+        "local": "course/cfe02dd153ea.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-facial.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-facial-zoom.jpg",
+        "local": "course/19a62a95030b.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-facial-zoom.jpg"
+      }
+    ],
+    "sound": "Sounds/facial_nerve.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 73,
+    "label": "VIII. Vestibulocochlear Nerve",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-vestibulo.jpg",
+        "local": "course/226e9cf9cb37.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-vestibulo.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-vestibulo-zoom.jpg",
+        "local": "course/86900580381d.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-vestibulo-zoom.jpg"
+      }
+    ],
+    "sound": "Sounds/vestibulocochlear_nerve.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 74,
+    "label": "IX. Glossopharyngeal Nerve",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-glosso.jpg",
+        "local": "course/21d726379010.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-glosso.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-glosso-zoom.jpg",
+        "local": "course/88170c350579.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-glosso-zoom.jpg"
+      }
+    ],
+    "sound": "Sounds/glossopharyngeal_nerve.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 75,
+    "label": "X. Vagus Nerve",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-vagus.jpg",
+        "local": "course/a02ba20eab28.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-vagus.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-vagus-zoom.jpg",
+        "local": "course/f242ca167063.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-vagus-zoom.jpg"
+      }
+    ],
+    "sound": "Sounds/vagus_nerve.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 76,
+    "label": "XI. Accessory Nerve",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Posterior",
+        "img": "Images/Sobotta-Brain-accessory.jpg",
+        "local": "course/b28fbf60c2ae.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-accessory.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-accessory-zoom.jpg",
+        "local": "course/4453dd9c22b1.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-accessory-zoom.jpg"
+      }
+    ],
+    "sound": "Sounds/accessory_nerve.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 77,
+    "label": "XII. Hypoglossal Nerve",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior",
+        "img": "Images/Sobotta-Brain-hypoglossal.jpg",
+        "local": "course/b825f0e37826.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobotta-Brain-hypoglossal.jpg"
+      },
+      {
+        "label": "Zoom",
+        "img": "Images/Sobota-hypoglossal-zoom.jpg",
+        "local": "course/874fe4d17d19.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Sobota-hypoglossal-zoom.jpg"
+      }
+    ],
+    "sound": "Sounds/hypoglossal_nerve.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 79,
+    "label": "Gray Matter",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/SC_graymatter_turner.jpg",
+        "local": "course/269db91b4397.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/SC_graymatter_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/grey_matter.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 80,
+    "label": "White Matter",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/SC_white_matter_turner.jpg",
+        "local": "course/c8da1c511d7f.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/SC_white_matter_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/white_matter.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 81,
+    "label": "Gray Commissure",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/SC_gray_commisure_turner.jpg",
+        "local": "course/3b9e79c3f974.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/SC_gray_commisure_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/comissure.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 83,
+    "label": "Ventral Horn",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/SC_ventral-horn_turner.jpg",
+        "local": "course/11d0489612d5.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/SC_ventral-horn_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/ventral_horn.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 84,
+    "label": "Lateral Horn",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/SC_lateralhorn_turner.jpg",
+        "local": "course/9b8dad5f9293.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/SC_lateralhorn_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/lateral_horn.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 85,
+    "label": "Dorsal Horn",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/SC_dorsalhorn_turner.jpg",
+        "local": "course/5dd3471b3697.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/SC_dorsalhorn_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/dorsal_horn.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 87,
+    "label": "Ventral Column",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/SC_ventralcolumn_turner.jpg",
+        "local": "course/7614d7cb02d1.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/SC_ventralcolumn_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/ventral_column.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 88,
+    "label": "Lateral Column",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/SC_lateral-column_turner.jpg",
+        "local": "course/ed0a110410c1.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/SC_lateral-column_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/lateral_column.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 89,
+    "label": "Dorsal Column",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/SC_dorsalcolumn_turner.jpg",
+        "local": "course/ccb15e28d67c.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/SC_dorsalcolumn_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/dorsal_column.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 90,
+    "label": "Central Canal",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/SC_centralcanal_turner.jpg",
+        "local": "course/d73330758969.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/SC_centralcanal_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/central_canal.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 91,
+    "label": "Anterior Median Fissure",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/SC_antmedfissure_turner.jpg",
+        "local": "course/3ef903ec5b0a.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/SC_antmedfissure_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/anterior_median_fissure.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 92,
+    "label": "Posterior Median Sulcus",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/SC_postmedfissure_turner.jpg",
+        "local": "course/c9c5208d3cb1.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/SC_postmedfissure_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/posterior_median_sulcus.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 93,
+    "label": "Dorsal Root Ganglion",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/SC_dorsalrootgang_turner.jpg",
+        "local": "course/2355ea79b734.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/SC_dorsalrootgang_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/dorsal_root_ganglion.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 95,
+    "label": "Soma",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Neuron_Anatomy_soma.jpg",
+        "local": "course/e08e9ec173ed.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Neuron_Anatomy_soma.jpg"
+      }
+    ],
+    "sound": "Sounds/soma.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 96,
+    "label": "Axon",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Neuron_Anatomy_axon.jpg",
+        "local": "course/4a3169aff41c.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Neuron_Anatomy_axon.jpg"
+      }
+    ],
+    "sound": "Sounds/axon.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 97,
+    "label": "Axon Hillock",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Neuron_Anatomy_hillock.jpg",
+        "local": "course/d6769af0197f.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Neuron_Anatomy_hillock.jpg"
+      }
+    ],
+    "sound": "Sounds/axon_hillock.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 98,
+    "label": "Dendrites",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Neuron_Anatomy_dendrites.jpg",
+        "local": "course/786f0bf2003b.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Neuron_Anatomy_dendrites.jpg"
+      }
+    ],
+    "sound": "Sounds/dendrite.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 99,
+    "label": "Nucleus",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Neuron_Anatomy_nucleus.jpg",
+        "local": "course/3544c596fd0c.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Neuron_Anatomy_nucleus.jpg"
+      }
+    ],
+    "sound": "Sounds/nucleus.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 100,
+    "label": "Myelin Sheath and Schwann Cell",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Neuron_Anatomy_myelin.jpg",
+        "local": "course/5d5dc3ce3efa.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Neuron_Anatomy_myelin.jpg"
+      }
+    ],
+    "sound": "Sounds/myelin_sheath.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 101,
+    "label": "Nodes of Ranvier",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Neuron_Anatomy_nodes.jpg",
+        "local": "course/3c46fbdd2aa2.jpg",
+        "original": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Images/Neuron_Anatomy_nodes.jpg"
+      }
+    ],
+    "sound": "Sounds/node_of_ranvier.wav",
+    "children": [],
+    "kind": "nervous"
+  },
+  {
+    "id": 5,
+    "label": "Eyebrows",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration",
+        "img": "Images/1-Eye_anterior_illustration-Eye_Brow.jpg",
+        "local": "course/5f450b10efa2.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/1-Eye_anterior_illustration-Eye_Brow.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/real_eye_eyebrow.jpg",
+        "local": "course/1baa8bb72341.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/real_eye_eyebrow.jpg"
+      }
+    ],
+    "sound": "Sounds/eyebrows.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 6,
+    "label": "Palpebrae",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration",
+        "img": "Images/1-Eye_anterior_illustration-Palpebrae.jpg",
+        "local": "course/ca0d4a370033.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/1-Eye_anterior_illustration-Palpebrae.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/real_eye_palpebra.jpg",
+        "local": "course/be448772ae7f.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/real_eye_palpebra.jpg"
+      }
+    ],
+    "sound": "Sounds/palpebrae.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 7,
+    "label": "Palpebral Fissure",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration",
+        "img": "Images/1-Eye_anterior_illustration-Palpebral_Fissure.jpg",
+        "local": "course/f71b59b22cd8.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/1-Eye_anterior_illustration-Palpebral_Fissure.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/real_eye_palpebral_fissure.jpg",
+        "local": "course/d49739ba4f6a.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/real_eye_palpebral_fissure.jpg"
+      }
+    ],
+    "sound": "Sounds/palpebral_fissure.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 8,
+    "label": "Caruncle",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/1-Eye_anterior_illustration-Caruncle.jpg",
+        "local": "course/a3446c023760.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/1-Eye_anterior_illustration-Caruncle.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/Sobotta-caruncle-face.jpg",
+        "local": "course/db7f15af7787.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Sobotta-caruncle-face.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/real_eye_caruncle.jpg",
+        "local": "course/3403058089ad.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/real_eye_caruncle.jpg"
+      }
+    ],
+    "sound": "Sounds/caruncle.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 9,
+    "label": "Eyelashes",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/real_eye_eyelashes.jpg",
+        "local": "course/594fba453eb4.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/real_eye_eyelashes.jpg"
+      }
+    ],
+    "sound": "Sounds/eyelashes.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 10,
+    "label": "Conjunctiva",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration",
+        "img": "Images/1-Eye_anterior_illustration-Conjunctiva.jpg",
+        "local": "course/5527f4a52582.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/1-Eye_anterior_illustration-Conjunctiva.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/real_eye_conjunctiva.jpg",
+        "local": "course/27c962ac118e.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/real_eye_conjunctiva.jpg"
+      }
+    ],
+    "sound": "Sounds/conjunctiva.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 12,
+    "label": "Lacrimal Gland",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration",
+        "img": "Images/1-Eye_anterior_illustration-Lacrimal_Gland.jpg",
+        "local": "course/69cbf1ba87c7.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/1-Eye_anterior_illustration-Lacrimal_Gland.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/real_eye_lacrimal_gland.jpg",
+        "local": "course/4df1e415cd41.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/real_eye_lacrimal_gland.jpg"
+      }
+    ],
+    "sound": "Sounds/lacrimal_gland.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 13,
+    "label": "Lacrimal Canaliculi",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/1-Eye_anterior_illustration-Lacrimal_Canaliculi.jpg",
+        "local": "course/e001a89f8716.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/1-Eye_anterior_illustration-Lacrimal_Canaliculi.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/Sobotta-canaliculi-face.jpg",
+        "local": "course/7ff98237eef9.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Sobotta-canaliculi-face.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/real_eye_lacrimal_caniliculi.jpg",
+        "local": "course/3520b46ae82d.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/real_eye_lacrimal_caniliculi.jpg"
+      }
+    ],
+    "sound": "Sounds/lacrimal_canaliculi.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 14,
+    "label": "Lacrimal Sac",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/1-Eye_anterior_illustration-Lacrimal_Sac.jpg",
+        "local": "course/313ef74ef2f5.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/1-Eye_anterior_illustration-Lacrimal_Sac.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/Sobotta-lacsac-face.jpg",
+        "local": "course/0abcdc5c4651.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Sobotta-lacsac-face.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/real_eye_lacrimal_sac.jpg",
+        "local": "course/cc75e70f4e48.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/real_eye_lacrimal_sac.jpg"
+      }
+    ],
+    "sound": "Sounds/lacrimal_sac.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 15,
+    "label": "Nasolacrimal Duct",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration",
+        "img": "Images/1-Eye_anterior_illustration-Nasolacrimal_Duct.jpg",
+        "local": "course/293d28949764.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/1-Eye_anterior_illustration-Nasolacrimal_Duct.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/real_eye_nasolacrimal_canal.jpg",
+        "local": "course/79362a1a37b2.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/real_eye_nasolacrimal_canal.jpg"
+      }
+    ],
+    "sound": "Sounds/nasolacrimal_duct.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 17,
+    "label": "Levator Palpebrae",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior Right Eye",
+        "img": "Images/lev-palp--turner-front.jpg",
+        "local": "course/b83eaabdc386.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/lev-palp--turner-front.jpg"
+      },
+      {
+        "label": "Lateral 1 Left Eye",
+        "img": "Images/Soboto-medial-eye-lev-palp.jpg",
+        "local": "course/641661e27c51.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Soboto-medial-eye-lev-palp.jpg"
+      },
+      {
+        "label": "Lateral 2 Right Eye",
+        "img": "Images/Gray-lev-palp-side.jpg",
+        "local": "course/9e57591fcb04.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Gray-lev-palp-side.jpg"
+      },
+      {
+        "label": "Top",
+        "img": "Images/Soboto-top-levator-palp.jpg",
+        "local": "course/b47821130d25.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Soboto-top-levator-palp.jpg"
+      }
+    ],
+    "sound": "Sounds/sup_rectus.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 18,
+    "label": "Superior Rectus",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior Right Eye",
+        "img": "Images/sup-rectus-turner-front.jpg",
+        "local": "course/b97d43360ac9.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/sup-rectus-turner-front.jpg"
+      },
+      {
+        "label": "Lateral 1 Right Eye",
+        "img": "Images/sup-rectus-turner-side.jpg",
+        "local": "course/7281b159fff7.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/sup-rectus-turner-side.jpg"
+      },
+      {
+        "label": "Lateral 2 Left Eye",
+        "img": "Images/Soboto-medial-eye-sup-rec.jpg",
+        "local": "course/f3a03f759c1f.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Soboto-medial-eye-sup-rec.jpg"
+      },
+      {
+        "label": "Lateral 3 Right Eye",
+        "img": "Images/Gray-sup-rec-side.jpg",
+        "local": "course/c07f2d681953.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Gray-sup-rec-side.jpg"
+      },
+      {
+        "label": "Top",
+        "img": "Images/Soboto-top-sup-rectus.jpg",
+        "local": "course/e5a997da8fb7.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Soboto-top-sup-rectus.jpg"
+      }
+    ],
+    "sound": "Sounds/sup_rectus.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 19,
+    "label": "Inferior Rectus",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior Right Eye",
+        "img": "Images/inf-rectus-turner-front.jpg",
+        "local": "course/64d16e211924.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/inf-rectus-turner-front.jpg"
+      },
+      {
+        "label": "Lateral 1 Right Eye",
+        "img": "Images/inf-rectus-turner-side.jpg",
+        "local": "course/921c274ff370.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/inf-rectus-turner-side.jpg"
+      },
+      {
+        "label": "Lateral 2 Left Eye",
+        "img": "Images/Soboto-medial-eye-inf-rec.jpg",
+        "local": "course/f70acf93e0b5.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Soboto-medial-eye-inf-rec.jpg"
+      },
+      {
+        "label": "Lateral 3 Right Eye",
+        "img": "Images/Gray-inf-rec-side.jpg",
+        "local": "course/f9159028cea0.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Gray-inf-rec-side.jpg"
+      }
+    ],
+    "sound": "Sounds/inf_rectus.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 20,
+    "label": "Medial Rectus",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior Right Eye",
+        "img": "Images/med-rectus-turner-front.jpg",
+        "local": "course/4d1a380c0326.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/med-rectus-turner-front.jpg"
+      },
+      {
+        "label": "Lateral 1 Right Eye",
+        "img": "Images/med-rectus-turner-side.jpg",
+        "local": "course/62c3bd6b6eed.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/med-rectus-turner-side.jpg"
+      },
+      {
+        "label": "Lateral 2 Right Eye",
+        "img": "Images/Gray-med-rec-side.jpg",
+        "local": "course/28c920f0de57.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Gray-med-rec-side.jpg"
+      },
+      {
+        "label": "Top",
+        "img": "Images/Soboto-top-rectus-med.jpg",
+        "local": "course/aca726def3cc.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Soboto-top-rectus-med.jpg"
+      }
+    ],
+    "sound": "Sounds/med_rectus.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 21,
+    "label": "Lateral Rectus",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior Right Eye",
+        "img": "Images/lat-rectus-turner-front.jpg",
+        "local": "course/5869c0863b64.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/lat-rectus-turner-front.jpg"
+      },
+      {
+        "label": "Lateral 1 Right Eye",
+        "img": "Images/lat-rectus-turner-side.jpg",
+        "local": "course/5f33d7601982.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/lat-rectus-turner-side.jpg"
+      },
+      {
+        "label": "Lateral 2 Left Eye",
+        "img": "Images/Soboto-medial-eye-lat-rec.jpg",
+        "local": "course/e4b9d78a39f0.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Soboto-medial-eye-lat-rec.jpg"
+      },
+      {
+        "label": "Lateral 3 Right Eye",
+        "img": "Images/Gray-lat-rec-side.jpg",
+        "local": "course/4a1591d6c983.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Gray-lat-rec-side.jpg"
+      },
+      {
+        "label": "Top",
+        "img": "Images/Soboto-top-lateral-rectus.jpg",
+        "local": "course/2242a1f70af1.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Soboto-top-lateral-rectus.jpg"
+      }
+    ],
+    "sound": "Sounds/lat_rectus.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 22,
+    "label": "Superior Oblique",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior Right Eye",
+        "img": "Images/sup-oblique-turner-front.jpg",
+        "local": "course/dff6a47a12ee.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/sup-oblique-turner-front.jpg"
+      },
+      {
+        "label": "Lateral 1 Right Eye",
+        "img": "Images/sup-oblique-turner-side.jpg",
+        "local": "course/6e556aa66268.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/sup-oblique-turner-side.jpg"
+      },
+      {
+        "label": "Lateral 2 Right Eye",
+        "img": "Images/Gray-sup-oblique-side.jpg",
+        "local": "course/ef9d2a5eccab.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Gray-sup-oblique-side.jpg"
+      },
+      {
+        "label": "Top",
+        "img": "Images/Soboto-top-sup-oblique.jpg",
+        "local": "course/7dcb587982f3.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Soboto-top-sup-oblique.jpg"
+      }
+    ],
+    "sound": "Sounds/sup_oblique.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 23,
+    "label": "Inferior Oblique",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Anterior Right Eye",
+        "img": "Images/inf-oblique-turner-front.jpg",
+        "local": "course/a3e398864b4c.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/inf-oblique-turner-front.jpg"
+      },
+      {
+        "label": "Lateral 1 Right Eye",
+        "img": "Images/inf-oblique-turner-side.jpg",
+        "local": "course/fc90934299b8.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/inf-oblique-turner-side.jpg"
+      },
+      {
+        "label": "Lateral 2 Left Eye",
+        "img": "Images/Soboto-medial-eye-inf-obliq.jpg",
+        "local": "course/60c89fced2cb.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Soboto-medial-eye-inf-obliq.jpg"
+      },
+      {
+        "label": "Lateral 3 Right Eye",
+        "img": "Images/Gray-inf-oblique-side.jpg",
+        "local": "course/22289f1c6d8e.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Gray-inf-oblique-side.jpg"
+      }
+    ],
+    "sound": "Sounds/inf_oblique.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 24,
+    "label": "Eye Chambers",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Replay Animation",
+        "img": "Images/Eye_Cross_Section_animation.gif",
+        "local": "course/0952e8d449d4.gif",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye_Cross_Section_animation.gif"
+      }
+    ],
+    "children": [
+      {
+        "id": 25,
+        "label": "Anterior Chamber",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/5-Eye_Cross_Section-Anterior_Chamber.jpg",
+            "local": "course/f5fa8585cad4.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Anterior_Chamber.jpg"
+          }
+        ],
+        "sound": "Sounds/ant_chamber.wav",
+        "children": []
+      },
+      {
+        "id": 26,
+        "label": "Posterior Chamber",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/5-Eye_Cross_Section-Posterior_Chamber.jpg",
+            "local": "course/78f34a39f0c0.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Posterior_Chamber.jpg"
+          }
+        ],
+        "sound": "Sounds/post_chamber.wav",
+        "children": []
+      },
+      {
+        "id": 27,
+        "label": "Aqueous Humor",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/5-Eye_Cross_Section-Aqueous_Humor.jpg",
+            "local": "course/36b821bebee4.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Aqueous_Humor.jpg"
+          }
+        ],
+        "sound": "Sounds/aqueous_humor.wav",
+        "children": []
+      },
+      {
+        "id": 28,
+        "label": "Vitreous Chamber with Vitreous Humor",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/5-Eye_Cross_Section-Vitreous_Humor.jpg",
+            "local": "course/9923342010de.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Vitreous_Humor.jpg"
+          }
+        ],
+        "sound": "Sounds/vit_chamber.wav",
+        "children": []
+      }
+    ],
+    "kind": "senses"
+  },
+  {
+    "id": 25,
+    "label": "Anterior Chamber",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/5-Eye_Cross_Section-Anterior_Chamber.jpg",
+        "local": "course/f5fa8585cad4.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Anterior_Chamber.jpg"
+      }
+    ],
+    "sound": "Sounds/ant_chamber.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 26,
+    "label": "Posterior Chamber",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/5-Eye_Cross_Section-Posterior_Chamber.jpg",
+        "local": "course/78f34a39f0c0.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Posterior_Chamber.jpg"
+      }
+    ],
+    "sound": "Sounds/post_chamber.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 27,
+    "label": "Aqueous Humor",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/5-Eye_Cross_Section-Aqueous_Humor.jpg",
+        "local": "course/36b821bebee4.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Aqueous_Humor.jpg"
+      }
+    ],
+    "sound": "Sounds/aqueous_humor.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 28,
+    "label": "Vitreous Chamber with Vitreous Humor",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/5-Eye_Cross_Section-Vitreous_Humor.jpg",
+        "local": "course/9923342010de.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Vitreous_Humor.jpg"
+      }
+    ],
+    "sound": "Sounds/vit_chamber.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 30,
+    "label": "Sclera",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration",
+        "img": "Images/5-Eye_Cross_Section-Sclera.jpg",
+        "local": "course/7f405126914a.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Sclera.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/real_sclera.jpg",
+        "local": "course/0731cf80f9b0.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/real_sclera.jpg"
+      }
+    ],
+    "sound": "Sounds/sclera.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 31,
+    "label": "Cornea",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/5-Eye_Cross_Section-Cornea.jpg",
+        "local": "course/14c2e078fc38.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Cornea.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/cornea_drawing.jpg",
+        "local": "course/0521a186753a.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/cornea_drawing.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/cornea_real.jpg",
+        "local": "course/83135a5c3286.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/cornea_real.jpg"
+      }
+    ],
+    "sound": "Sounds/cornea.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 33,
+    "label": "Choroid",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/6-Eye_Cross_Section_Full-Choroid.jpg",
+        "local": "course/73a3581d7087.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/6-Eye_Cross_Section_Full-Choroid.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/choroid-wiki.jpg",
+        "local": "course/351e87927769.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/choroid-wiki.jpg"
+      },
+      {
+        "label": "Highlight in Blue",
+        "img": "Images/choroid-wiki-blue.jpg",
+        "local": "course/974f52d0a6dd.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/choroid-wiki-blue.jpg"
+      }
+    ],
+    "sound": "Sounds/choroid.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 34,
+    "label": "Ciliary Body",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/6-Eye_Cross_Section_Full-Ciliary_Body.jpg",
+        "local": "course/f6efd402e9a8.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/6-Eye_Cross_Section_Full-Ciliary_Body.jpg"
+      }
+    ],
+    "sound": "Sounds/ciliary_body.wav",
+    "children": [
+      {
+        "id": 35,
+        "label": "Ciliary Muscles",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/5-Eye_Cross_Section_ciliary_muscle.jpg",
+            "local": "course/167074b7bfd7.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section_ciliary_muscle.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/Eye-dia-Wiki-ciliary-mm.jpg",
+            "local": "course/26e3f199c015.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye-dia-Wiki-ciliary-mm.jpg"
+          },
+          {
+            "label": "Highlight in Blue",
+            "img": "Images/Eye-dia-Wiki-ciliary-blu.jpg",
+            "local": "course/49ee08f1498f.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye-dia-Wiki-ciliary-blu.jpg"
+          }
+        ],
+        "sound": "Sounds/ciliary_muscles.wav",
+        "children": []
+      },
+      {
+        "id": 36,
+        "label": "Suspensory Ligaments",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/5-Eye_Cross_Section-Suspensory_Ligaments.jpg",
+            "local": "course/f3773ba1b9ca.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Suspensory_Ligaments.jpg"
+          },
+          {
+            "label": "Illustration 1",
+            "img": "Images/5-Eye_Cross_Section-Suspensory_Ligaments.jpg",
+            "local": "course/f3773ba1b9ca.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Suspensory_Ligaments.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/Eye-dia-Wiki-lig.jpg",
+            "local": "course/9f005e9dbdf7.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye-dia-Wiki-lig.jpg"
+          },
+          {
+            "label": "Highlight in Blue",
+            "img": "Images/Eye-dia-Wiki-lig-blu.jpg",
+            "local": "course/82daefc34740.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye-dia-Wiki-lig-blu.jpg"
+          }
+        ],
+        "sound": "Sounds/susp_ligaments.wav",
+        "children": []
+      }
+    ],
+    "kind": "senses"
+  },
+  {
+    "id": 35,
+    "label": "Ciliary Muscles",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/5-Eye_Cross_Section_ciliary_muscle.jpg",
+        "local": "course/167074b7bfd7.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section_ciliary_muscle.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/Eye-dia-Wiki-ciliary-mm.jpg",
+        "local": "course/26e3f199c015.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye-dia-Wiki-ciliary-mm.jpg"
+      },
+      {
+        "label": "Highlight in Blue",
+        "img": "Images/Eye-dia-Wiki-ciliary-blu.jpg",
+        "local": "course/49ee08f1498f.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye-dia-Wiki-ciliary-blu.jpg"
+      }
+    ],
+    "sound": "Sounds/ciliary_muscles.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 36,
+    "label": "Suspensory Ligaments",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/5-Eye_Cross_Section-Suspensory_Ligaments.jpg",
+        "local": "course/f3773ba1b9ca.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Suspensory_Ligaments.jpg"
+      },
+      {
+        "label": "Illustration 1",
+        "img": "Images/5-Eye_Cross_Section-Suspensory_Ligaments.jpg",
+        "local": "course/f3773ba1b9ca.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Suspensory_Ligaments.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/Eye-dia-Wiki-lig.jpg",
+        "local": "course/9f005e9dbdf7.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye-dia-Wiki-lig.jpg"
+      },
+      {
+        "label": "Highlight in Blue",
+        "img": "Images/Eye-dia-Wiki-lig-blu.jpg",
+        "local": "course/82daefc34740.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye-dia-Wiki-lig-blu.jpg"
+      }
+    ],
+    "sound": "Sounds/susp_ligaments.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 37,
+    "label": "Iris",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration",
+        "img": "Images/5-Eye_Cross_Section-Iris.jpg",
+        "local": "course/b963865c2a93.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Iris.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/iris2.jpg",
+        "local": "course/d1ef49ce29b3.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/iris2.jpg"
+      }
+    ],
+    "sound": "Sounds/iris.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 38,
+    "label": "Lens",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration",
+        "img": "Images/5-Eye_Cross_Section-Lens.jpg",
+        "local": "course/2622d439f7cf.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/5-Eye_Cross_Section-Lens.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/cataract2.jpg",
+        "local": "course/aea3ba2b97f2.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/cataract2.jpg"
+      }
+    ],
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 39,
+    "label": "Pupil",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration",
+        "img": "Images/pupil-wiki.jpg",
+        "local": "course/51f24a6a7622.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/pupil-wiki.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/pupil-wiki2.jpg",
+        "local": "course/7e8c19b1f33a.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/pupil-wiki2.jpg"
+      }
+    ],
+    "sound": "Sounds/pupil.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 40,
+    "label": "Nervous Tunic (Retina)",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration",
+        "img": "Images/6-Eye_Cross_Section_Full-Retina.jpg",
+        "local": "course/6edcae540ca7.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/6-Eye_Cross_Section_Full-Retina.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/Eye-diagram-Wiki-retina.jpg",
+        "local": "course/2ee001f242e1.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye-diagram-Wiki-retina.jpg"
+      },
+      {
+        "label": "Higlight in Blue",
+        "img": "Images/Eye-Wiki-retina-blue.jpg",
+        "local": "course/509009b17d96.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye-Wiki-retina-blue.jpg"
+      }
+    ],
+    "children": [
+      {
+        "id": 41,
+        "label": "Ora Serrata",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/6-Eye_Cross_Section_Full-Ora_Serrata.jpg",
+            "local": "course/d7b3863a0dcd.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/6-Eye_Cross_Section_Full-Ora_Serrata.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/Eye-dia-Wiki-ora-serr.jpg",
+            "local": "course/325d2b392ea8.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye-dia-Wiki-ora-serr.jpg"
+          }
+        ],
+        "sound": "Sounds/ora_serrata.wav",
+        "children": []
+      },
+      {
+        "id": 42,
+        "label": "Macula Lutea",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/6-Eye_Cross_Section_Full-Macula_Lutea.jpg",
+            "local": "course/d249b851ddf3.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/6-Eye_Cross_Section_Full-Macula_Lutea.jpg"
+          },
+          {
+            "label": "Real Eye",
+            "img": "Images/Macula-Wiki1.jpg",
+            "local": "course/d3981bb62a7e.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Macula-Wiki1.jpg"
+          }
+        ],
+        "sound": "Sounds/macula_lutea.wav",
+        "children": []
+      },
+      {
+        "id": 43,
+        "label": "Central Fovea (Fovea Centralis)",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/6-Eye_Cross_Section_Full-Central_Fovea.jpg",
+            "local": "course/8a7a462004be.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/6-Eye_Cross_Section_Full-Central_Fovea.jpg"
+          },
+          {
+            "label": "Real Eye",
+            "img": "Images/Fovea-Wiki1.jpg",
+            "local": "course/df8a574be373.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Fovea-Wiki1.jpg"
+          }
+        ],
+        "sound": "Sounds/fovea_centralis.wav",
+        "children": []
+      },
+      {
+        "id": 44,
+        "label": "Optic Disc",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/6-Eye_Cross_Section_Full-Optic_Disc.jpg",
+            "local": "course/febc0d86b84c.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/6-Eye_Cross_Section_Full-Optic_Disc.jpg"
+          },
+          {
+            "label": "Real Eye 1",
+            "img": "Images/OpticDisc-Wiki1.jpg",
+            "local": "course/ca907aa4e5d4.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/OpticDisc-Wiki1.jpg"
+          },
+          {
+            "label": "Real Eye 2",
+            "img": "Images/optic-disc-wiki-3.jpg",
+            "local": "course/a404c42388b0.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/optic-disc-wiki-3.jpg"
+          }
+        ],
+        "sound": "Sounds/optic_disk.wav",
+        "children": []
+      },
+      {
+        "id": 45,
+        "label": "Optic Nerve",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/6-Eye_Cross_Section_Full-Optic-Nerve.jpg",
+            "local": "course/ea09992f1f3e.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/6-Eye_Cross_Section_Full-Optic-Nerve.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/Eye-dia-Wiki-optic.jpg",
+            "local": "course/be70414c806b.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye-dia-Wiki-optic.jpg"
+          },
+          {
+            "label": "Illustration 3",
+            "img": "Images/gray-optic-nerve.jpg",
+            "local": "course/12dd5c818a3e.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/gray-optic-nerve.jpg"
+          }
+        ],
+        "sound": "Sounds/optic_nerv.wav",
+        "children": []
+      }
+    ],
+    "kind": "senses"
+  },
+  {
+    "id": 41,
+    "label": "Ora Serrata",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/6-Eye_Cross_Section_Full-Ora_Serrata.jpg",
+        "local": "course/d7b3863a0dcd.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/6-Eye_Cross_Section_Full-Ora_Serrata.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/Eye-dia-Wiki-ora-serr.jpg",
+        "local": "course/325d2b392ea8.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye-dia-Wiki-ora-serr.jpg"
+      }
+    ],
+    "sound": "Sounds/ora_serrata.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 42,
+    "label": "Macula Lutea",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/6-Eye_Cross_Section_Full-Macula_Lutea.jpg",
+        "local": "course/d249b851ddf3.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/6-Eye_Cross_Section_Full-Macula_Lutea.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/Macula-Wiki1.jpg",
+        "local": "course/d3981bb62a7e.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Macula-Wiki1.jpg"
+      }
+    ],
+    "sound": "Sounds/macula_lutea.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 43,
+    "label": "Central Fovea (Fovea Centralis)",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/6-Eye_Cross_Section_Full-Central_Fovea.jpg",
+        "local": "course/8a7a462004be.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/6-Eye_Cross_Section_Full-Central_Fovea.jpg"
+      },
+      {
+        "label": "Real Eye",
+        "img": "Images/Fovea-Wiki1.jpg",
+        "local": "course/df8a574be373.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Fovea-Wiki1.jpg"
+      }
+    ],
+    "sound": "Sounds/fovea_centralis.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 44,
+    "label": "Optic Disc",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/6-Eye_Cross_Section_Full-Optic_Disc.jpg",
+        "local": "course/febc0d86b84c.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/6-Eye_Cross_Section_Full-Optic_Disc.jpg"
+      },
+      {
+        "label": "Real Eye 1",
+        "img": "Images/OpticDisc-Wiki1.jpg",
+        "local": "course/ca907aa4e5d4.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/OpticDisc-Wiki1.jpg"
+      },
+      {
+        "label": "Real Eye 2",
+        "img": "Images/optic-disc-wiki-3.jpg",
+        "local": "course/a404c42388b0.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/optic-disc-wiki-3.jpg"
+      }
+    ],
+    "sound": "Sounds/optic_disk.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 45,
+    "label": "Optic Nerve",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/6-Eye_Cross_Section_Full-Optic-Nerve.jpg",
+        "local": "course/ea09992f1f3e.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/6-Eye_Cross_Section_Full-Optic-Nerve.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/Eye-dia-Wiki-optic.jpg",
+        "local": "course/be70414c806b.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Eye-dia-Wiki-optic.jpg"
+      },
+      {
+        "label": "Illustration 3",
+        "img": "Images/gray-optic-nerve.jpg",
+        "local": "course/12dd5c818a3e.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/gray-optic-nerve.jpg"
+      }
+    ],
+    "sound": "Sounds/optic_nerv.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 49,
+    "label": "Pinna (Auricle)",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "illustration",
+        "img": "Images/Sobotta-auricle.jpg",
+        "local": "course/ff8258e99234.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Sobotta-auricle.jpg"
+      },
+      {
+        "label": "real ear",
+        "img": "Images/adam_ea_pinnar.jpg",
+        "local": "course/ba5e9d06ff9c.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/adam_ea_pinnar.jpg"
+      }
+    ],
+    "sound": "Sounds/auricle.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 50,
+    "label": "Lobule",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/adam_ea_lobule.jpg",
+        "local": "course/90102b43378b.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/adam_ea_lobule.jpg"
+      }
+    ],
+    "sound": "Sounds/lobule.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 51,
+    "label": "Tragus",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Real Ear",
+        "img": "Images/adam_ear_tragus.jpg",
+        "local": "course/88c37feca6a2.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/adam_ear_tragus.jpg"
+      },
+      {
+        "label": "Highlight in Blue",
+        "img": "Images/adam_ear_tragus_blu.jpg",
+        "local": "course/5ae1ea5a4505.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/adam_ear_tragus_blu.jpg"
+      }
+    ],
+    "sound": "Sounds/tragus.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 52,
+    "label": "External Auditory (Acoustic) Meatus and Canal",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "External Meatus",
+        "img": "Images/adam_ear_meatus.jpg",
+        "local": "course/ce804e2c2c2b.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/adam_ear_meatus.jpg"
+      },
+      {
+        "label": "Auditory Canal",
+        "img": "Images/Auditory_Canal_box.jpg",
+        "local": "course/7a3d01c430a1.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Auditory_Canal_box.jpg"
+      },
+      {
+        "label": "Higlight in Blue",
+        "img": "Images/Auditory_Canal_highlight.jpg",
+        "local": "course/caac0140f4fd.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Auditory_Canal_highlight.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/auditory_canal_turner.jpg",
+        "local": "course/8d0228de98f7.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/auditory_canal_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/ext_aucustic_meatus.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 53,
+    "label": "Tympanic Membrane",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/tympanic_membrane_box.jpg",
+        "local": "course/9dea5f4879b5.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/tympanic_membrane_box.jpg"
+      },
+      {
+        "label": "Highlight in Blue",
+        "img": "Images/tympanic_membrane_highlight.jpg",
+        "local": "course/56cbae38770b.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/tympanic_membrane_highlight.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/tympanic_membrane_turner.jpg",
+        "local": "course/ca9a3e96b7b6.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/tympanic_membrane_turner.jpg"
+      },
+      {
+        "label": "Illustration 3",
+        "img": "Images/Tympanic-Membrane.jpg",
+        "local": "course/8aadddad9dcb.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Tympanic-Membrane.jpg"
+      }
+    ],
+    "sound": "Sounds/tymp_membrane.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 55,
+    "label": "Eustachian (Auditory) Tube",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/Auditory_tube_box.jpg",
+        "local": "course/26e34b59b16e.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Auditory_tube_box.jpg"
+      },
+      {
+        "label": "Highlight in Blue",
+        "img": "Images/Auditory_tube_highlight.jpg",
+        "local": "course/dcebb7a878b8.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Auditory_tube_highlight.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/auditory_tube_turner.jpg",
+        "local": "course/b0c522983472.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/auditory_tube_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/eustachian_tube.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 56,
+    "label": "Auditory Ossicles (Ear Bones)",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/ossicles_bw.jpg",
+        "local": "course/2d20d6fac5d0.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/ossicles_bw.jpg"
+      }
+    ],
+    "children": [
+      {
+        "id": 57,
+        "label": "Malleus",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/ossicles_bw_malleus.jpg",
+            "local": "course/ac7b68c473ba.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/ossicles_bw_malleus.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/maleous_turner.jpg",
+            "local": "course/12670f5f0054.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/maleous_turner.jpg"
+          }
+        ],
+        "sound": "Sounds/malleus.wav",
+        "children": []
+      },
+      {
+        "id": 58,
+        "label": "Incus",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/ossicles_bw_incus.jpg",
+            "local": "course/4861dd162448.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/ossicles_bw_incus.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/incus_turner.jpg",
+            "local": "course/38d0d7bd8bd5.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/incus_turner.jpg"
+          }
+        ],
+        "sound": "Sounds/incus.wav",
+        "children": []
+      },
+      {
+        "id": 59,
+        "label": "Stapes",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/ossicles_bw_stapes.jpg",
+            "local": "course/12afaf4befcb.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/ossicles_bw_stapes.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/stapes_turner.jpg",
+            "local": "course/fcae737f702d.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/stapes_turner.jpg"
+          }
+        ],
+        "sound": "Sounds/stapes.wav",
+        "children": []
+      }
+    ],
+    "kind": "senses"
+  },
+  {
+    "id": 57,
+    "label": "Malleus",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/ossicles_bw_malleus.jpg",
+        "local": "course/ac7b68c473ba.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/ossicles_bw_malleus.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/maleous_turner.jpg",
+        "local": "course/12670f5f0054.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/maleous_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/malleus.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 58,
+    "label": "Incus",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/ossicles_bw_incus.jpg",
+        "local": "course/4861dd162448.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/ossicles_bw_incus.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/incus_turner.jpg",
+        "local": "course/38d0d7bd8bd5.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/incus_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/incus.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 59,
+    "label": "Stapes",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/ossicles_bw_stapes.jpg",
+        "local": "course/12afaf4befcb.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/ossicles_bw_stapes.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/stapes_turner.jpg",
+        "local": "course/fcae737f702d.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/stapes_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/stapes.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 60,
+    "label": "Tensor Tympani Muscle",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/tensor-tympani_box.jpg",
+        "local": "course/a88d4f664c07.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/tensor-tympani_box.jpg"
+      },
+      {
+        "label": "Highlight in Blue",
+        "img": "Images/tensor-tympani_highlight.jpg",
+        "local": "course/c81dabb0180d.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/tensor-tympani_highlight.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/tensor_tympani_turner.jpg",
+        "local": "course/cfaeaf53617d.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/tensor_tympani_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/tensor_typm_muscle.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 61,
+    "label": "Stapedius Muscle",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/stapedius_turner.jpg",
+        "local": "course/21985f66e64b.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/stapedius_turner.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/stapedius-wiki1.jpg",
+        "local": "course/2200b612175d.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/stapedius-wiki1.jpg"
+      }
+    ],
+    "sound": "Sounds/stapedius_muscle.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 62,
+    "label": "Fenestra Vestibuli (Oval Window)",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/oval_window_turner.jpg",
+        "local": "course/9c013a876c15.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/oval_window_turner.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/oval_window_lg.jpg",
+        "local": "course/6502685c764d.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/oval_window_lg.jpg"
+      }
+    ],
+    "sound": "Sounds/fenestra_vestibuli.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 63,
+    "label": "Fenestra Cochlea (Round Window)",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/round_window_turner.jpg",
+        "local": "course/e1af9095b109.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/round_window_turner.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/round_window_lg.jpg",
+        "local": "course/5f0ad4529928.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/round_window_lg.jpg"
+      }
+    ],
+    "sound": "Sounds/fenestra_cochlea.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 65,
+    "label": "Cochlea",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/cochlea_box.jpg",
+        "local": "course/3eb7677124cf.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/cochlea_box.jpg"
+      },
+      {
+        "label": "Highlight in Blue",
+        "img": "Images/cochlea_highlight.jpg",
+        "local": "course/56e1dbac9ed3.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/cochlea_highlight.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/cochlea_turner.jpg",
+        "local": "course/53d6cf0b8d4b.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/cochlea_turner.jpg"
+      }
+    ],
+    "sound": "Sounds/cochlea.wav",
+    "children": [
+      {
+        "id": 66,
+        "label": "Scala Vestibuli",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/scala_vestibuli_wiki1.jpg",
+            "local": "course/5790a563cc1e.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/scala_vestibuli_wiki1.jpg"
+          }
+        ],
+        "sound": "Sounds/scala_vestibuli.wav",
+        "children": []
+      },
+      {
+        "id": 67,
+        "label": "Vestibular Membrane",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/vestibular_membrane_wiki1.jpg",
+            "local": "course/a91692921b01.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/vestibular_membrane_wiki1.jpg"
+          }
+        ],
+        "sound": "Sounds/vestibular_membrane.wav",
+        "children": []
+      },
+      {
+        "id": 68,
+        "label": "Scala Tympani",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/scala_tympani_wiki1.jpg",
+            "local": "course/5648db6ed9f3.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/scala_tympani_wiki1.jpg"
+          }
+        ],
+        "sound": "Sounds/scala_tympani.wav",
+        "children": []
+      },
+      {
+        "id": 69,
+        "label": "Scala Media (Cochlear Duct)",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/scala_media_wiki1.jpg",
+            "local": "course/8f89d9eb8267.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/scala_media_wiki1.jpg"
+          }
+        ],
+        "sound": "Sounds/scala_media.wav",
+        "children": []
+      }
+    ],
+    "kind": "senses"
+  },
+  {
+    "id": 66,
+    "label": "Scala Vestibuli",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/scala_vestibuli_wiki1.jpg",
+        "local": "course/5790a563cc1e.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/scala_vestibuli_wiki1.jpg"
+      }
+    ],
+    "sound": "Sounds/scala_vestibuli.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 67,
+    "label": "Vestibular Membrane",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/vestibular_membrane_wiki1.jpg",
+        "local": "course/a91692921b01.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/vestibular_membrane_wiki1.jpg"
+      }
+    ],
+    "sound": "Sounds/vestibular_membrane.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 68,
+    "label": "Scala Tympani",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/scala_tympani_wiki1.jpg",
+        "local": "course/5648db6ed9f3.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/scala_tympani_wiki1.jpg"
+      }
+    ],
+    "sound": "Sounds/scala_tympani.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 69,
+    "label": "Scala Media (Cochlear Duct)",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/scala_media_wiki1.jpg",
+        "local": "course/8f89d9eb8267.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/scala_media_wiki1.jpg"
+      }
+    ],
+    "sound": "Sounds/scala_media.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 70,
+    "label": "Organ of Corti (Spiral Organ)",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/organ_corti_wiki1.jpg",
+        "local": "course/0a1fed7e775c.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/organ_corti_wiki1.jpg"
+      }
+    ],
+    "sound": "Sounds/organ_of_corti.wav",
+    "children": [
+      {
+        "id": 71,
+        "label": "Basilar Membrane",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/basilar_membrane_wiki1.jpg",
+            "local": "course/8481da8e0229.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/basilar_membrane_wiki1.jpg"
+          }
+        ],
+        "sound": "Sounds/basilar_membrane.wav",
+        "children": []
+      },
+      {
+        "id": 72,
+        "label": "Tectorial Membrane",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/tectoria_wiki1.jpg",
+            "local": "course/f3cb083c60ea.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/tectoria_wiki1.jpg"
+          }
+        ],
+        "sound": "Sounds/tectorial_membrane.wav",
+        "children": []
+      },
+      {
+        "id": 73,
+        "label": "Hair Cells",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/Hair-Cells1.jpg",
+            "local": "course/447707fe0415.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Hair-Cells1.jpg"
+          }
+        ],
+        "sound": "Sounds/hair_cells.wav",
+        "children": []
+      }
+    ],
+    "kind": "senses"
+  },
+  {
+    "id": 71,
+    "label": "Basilar Membrane",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/basilar_membrane_wiki1.jpg",
+        "local": "course/8481da8e0229.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/basilar_membrane_wiki1.jpg"
+      }
+    ],
+    "sound": "Sounds/basilar_membrane.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 72,
+    "label": "Tectorial Membrane",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/tectoria_wiki1.jpg",
+        "local": "course/f3cb083c60ea.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/tectoria_wiki1.jpg"
+      }
+    ],
+    "sound": "Sounds/tectorial_membrane.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 73,
+    "label": "Hair Cells",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/Hair-Cells1.jpg",
+        "local": "course/447707fe0415.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/Hair-Cells1.jpg"
+      }
+    ],
+    "sound": "Sounds/hair_cells.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 74,
+    "label": "Vestibulocochlear (Auditory) Nerve",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration",
+        "img": "Images/vestib_coch_box.jpg",
+        "local": "course/553cf2b6706b.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/vestib_coch_box.jpg"
+      },
+      {
+        "label": "Highlight in Blue",
+        "img": "Images/vestib_coch_highlight.jpg",
+        "local": "course/e000232f6725.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/vestib_coch_highlight.jpg"
+      }
+    ],
+    "sound": "Sounds/vestibulococh_or_aud_nerve.wav",
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 75,
+    "label": "Semicircular Canals",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/semicircular_canals_soboto.jpg",
+        "local": "course/e8c38082ab6d.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/semicircular_canals_soboto.jpg"
+      }
+    ],
+    "sound": "Sounds/semicircular_canals.wav",
+    "children": [
+      {
+        "id": 76,
+        "label": "Lateral Semicircular Canal",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/lateral_canal_soboto.jpg",
+            "local": "course/5d6818cf2ab2.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/lateral_canal_soboto.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/lateral_canal_box.jpg",
+            "local": "course/0424a64eb204.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/lateral_canal_box.jpg"
+          }
+        ],
+        "children": []
+      },
+      {
+        "id": 77,
+        "label": "Superior Semicircular Canal",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/superior_canal_soboto.jpg",
+            "local": "course/bc6a7ad3a20a.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/superior_canal_soboto.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/superior_canal_box.jpg",
+            "local": "course/574c107e78c4.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/superior_canal_box.jpg"
+          }
+        ],
+        "children": []
+      },
+      {
+        "id": 78,
+        "label": "Posterior Semicircular Canal",
+        "type": "img",
+        "buttons": [
+          {
+            "label": "Illustration 1",
+            "img": "Images/posterior_canal_soboto.jpg",
+            "local": "course/5541b224eddf.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/posterior_canal_soboto.jpg"
+          },
+          {
+            "label": "Illustration 2",
+            "img": "Images/posterior_canal_box.jpg",
+            "local": "course/094734b0dc65.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/posterior_canal_box.jpg"
+          }
+        ],
+        "children": []
+      },
+      {
+        "id": 79,
+        "label": "Ampullae",
+        "type": "img",
+        "buttons": [
+          {
+            "img": "Images/ampulae_soboto.jpg",
+            "local": "course/e40bc52fa7d6.jpg",
+            "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/ampulae_soboto.jpg"
+          }
+        ],
+        "sound": "Sounds/ampullae.wav",
+        "children": []
+      }
+    ],
+    "kind": "senses"
+  },
+  {
+    "id": 76,
+    "label": "Lateral Semicircular Canal",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/lateral_canal_soboto.jpg",
+        "local": "course/5d6818cf2ab2.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/lateral_canal_soboto.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/lateral_canal_box.jpg",
+        "local": "course/0424a64eb204.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/lateral_canal_box.jpg"
+      }
+    ],
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 77,
+    "label": "Superior Semicircular Canal",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/superior_canal_soboto.jpg",
+        "local": "course/bc6a7ad3a20a.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/superior_canal_soboto.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/superior_canal_box.jpg",
+        "local": "course/574c107e78c4.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/superior_canal_box.jpg"
+      }
+    ],
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 78,
+    "label": "Posterior Semicircular Canal",
+    "type": "img",
+    "buttons": [
+      {
+        "label": "Illustration 1",
+        "img": "Images/posterior_canal_soboto.jpg",
+        "local": "course/5541b224eddf.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/posterior_canal_soboto.jpg"
+      },
+      {
+        "label": "Illustration 2",
+        "img": "Images/posterior_canal_box.jpg",
+        "local": "course/094734b0dc65.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/posterior_canal_box.jpg"
+      }
+    ],
+    "children": [],
+    "kind": "senses"
+  },
+  {
+    "id": 79,
+    "label": "Ampullae",
+    "type": "img",
+    "buttons": [
+      {
+        "img": "Images/ampulae_soboto.jpg",
+        "local": "course/e40bc52fa7d6.jpg",
+        "original": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Images/ampulae_soboto.jpg"
+      }
+    ],
+    "sound": "Sounds/ampullae.wav",
+    "children": [],
+    "kind": "senses"
+  }
+]
