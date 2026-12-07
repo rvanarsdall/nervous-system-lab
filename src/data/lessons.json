@@ -2312,7 +2312,8 @@
     ],
     "source": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/index.html",
     "sourceText": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Pages/12_1_1_intro_nervous.html",
-    "script": "[upbeat] Olfactory nerve. Cranial nerve one carries smell information from the upper nasal cavity. On the brain's underside, look at the far anterior olfactory region; distinguish the bulb and tract when separately pinned. Olfactory refers to smell. [confident] Remember: One nose, nerve one, smell."
+    "script": "[upbeat] Olfactory nerve. Cranial nerve one carries smell information from the upper nasal cavity. On the brain's underside, look at the far anterior olfactory region; distinguish the bulb and tract when separately pinned. Olfactory refers to smell. [confident] Remember: One nose, nerve one, smell.",
+    "cranialNumeral": "I"
   },
   {
     "id": "n63",
@@ -2428,7 +2429,8 @@
     ],
     "source": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/index.html",
     "sourceText": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Pages/12_1_1_intro_nervous.html",
-    "script": "[upbeat] Optic nerve. Cranial nerve two carries visual information from the retina toward the optic chiasma. Look for the segment in front of the crossing, on the eye side. Optic refers to sight. [confident] Remember: Before the crossing: optic nerve."
+    "script": "[upbeat] Optic nerve. Cranial nerve two carries visual information from the retina toward the optic chiasma. Look for the segment in front of the crossing, on the eye side. Optic refers to sight. [confident] Remember: Before the crossing: optic nerve.",
+    "cranialNumeral": "II"
   },
   {
     "id": "n66",
@@ -2584,7 +2586,8 @@
     ],
     "source": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/index.html",
     "sourceText": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Pages/12_1_1_intro_nervous.html",
-    "script": "[upbeat] Oculomotor nerve. Cranial nerve three controls most eye movements, eyelid elevation, and pupil constriction. Find the paired nerves emerging from the front of the midbrain, above the pons. Oculo means eye; motor means mover. [confident] Remember: Three moves most of the eye."
+    "script": "[upbeat] Oculomotor nerve. Cranial nerve three controls most eye movements, eyelid elevation, and pupil constriction. Find the paired nerves emerging from the front of the midbrain, above the pons. Oculo means eye; motor means mover. [confident] Remember: Three moves most of the eye.",
+    "cranialNumeral": "III"
   },
   {
     "id": "n69",
@@ -2624,7 +2627,8 @@
     ],
     "source": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/index.html",
     "sourceText": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Pages/12_1_1_intro_nervous.html",
-    "script": "[upbeat] Trochlear nerve. Cranial nerve four supplies the superior oblique eye muscle. Look for a very slender nerve wrapping around the upper brainstem; it emerges from the dorsal midbrain. Trochlear relates to a pulley used by its target muscle. [confident] Remember: Four follows the pulley muscle."
+    "script": "[upbeat] Trochlear nerve. Cranial nerve four supplies the superior oblique eye muscle. Look for a very slender nerve wrapping around the upper brainstem; it emerges from the dorsal midbrain. Trochlear relates to a pulley used by its target muscle. [confident] Remember: Four follows the pulley muscle.",
+    "cranialNumeral": "IV"
   },
   {
     "id": "n70",
@@ -2664,7 +2668,8 @@
     ],
     "source": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/index.html",
     "sourceText": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Pages/12_1_1_intro_nervous.html",
-    "script": "[upbeat] Trigeminal nerve. Cranial nerve five provides much facial sensation and controls chewing muscles. Find the large nerve emerging from the lateral pons. Tri means three, referring to its three main divisions. [confident] Remember: Five feels the face and helps you chew."
+    "script": "[upbeat] Trigeminal nerve. Cranial nerve five provides much facial sensation and controls chewing muscles. Find the large nerve emerging from the lateral pons. Tri means three, referring to its three main divisions. [confident] Remember: Five feels the face and helps you chew.",
+    "cranialNumeral": "V"
   },
   {
     "id": "n71",
@@ -2704,7 +2709,8 @@
     ],
     "source": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/index.html",
     "sourceText": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Pages/12_1_1_intro_nervous.html",
-    "script": "[upbeat] Abducens nerve. Cranial nerve six supplies the lateral rectus muscle to move the eye outward. Find the slender nerve near the midline at the junction of the pons and medulla. Abducens means leading away. [confident] Remember: Six sends the eye sideways."
+    "script": "[upbeat] Abducens nerve. Cranial nerve six supplies the lateral rectus muscle to move the eye outward. Find the slender nerve near the midline at the junction of the pons and medulla. Abducens means leading away. [confident] Remember: Six sends the eye sideways.",
+    "cranialNumeral": "VI"
   },
   {
     "id": "n72",
@@ -2744,7 +2750,8 @@
     ],
     "source": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/index.html",
     "sourceText": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Pages/12_1_1_intro_nervous.html",
-    "script": "[upbeat] Facial nerve. Cranial nerve seven controls facial expression and carries taste from the front two-thirds of the tongue. Find it near the lateral pons-medulla junction, close to the hearing and balance nerve. Facial refers to the face. [confident] Remember: Seven makes a smile."
+    "script": "[upbeat] Facial nerve. Cranial nerve seven controls facial expression and carries taste from the front two-thirds of the tongue. Find it near the lateral pons-medulla junction, close to the hearing and balance nerve. Facial refers to the face. [confident] Remember: Seven makes a smile.",
+    "cranialNumeral": "VII"
   },
   {
     "id": "n73",
@@ -2784,7 +2791,8 @@
     ],
     "source": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/index.html",
     "sourceText": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Pages/12_1_1_intro_nervous.html",
-    "script": "[upbeat] Vestibulocochlear nerve. Cranial nerve eight carries hearing and balance information from the inner ear. At the lateral pons-medulla junction, look beside the facial nerve for the larger sensory bundle. Vestibulo refers to balance structures; cochlear refers to the hearing organ. [confident] Remember: Eight hears and keeps you upright."
+    "script": "[upbeat] Vestibulocochlear nerve. Cranial nerve eight carries hearing and balance information from the inner ear. At the lateral pons-medulla junction, look beside the facial nerve for the larger sensory bundle. Vestibulo refers to balance structures; cochlear refers to the hearing organ. [confident] Remember: Eight hears and keeps you upright.",
+    "cranialNumeral": "VIII"
   },
   {
     "id": "n74",
@@ -2824,7 +2832,8 @@
     ],
     "source": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/index.html",
     "sourceText": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Pages/12_1_1_intro_nervous.html",
-    "script": "[upbeat] Glossopharyngeal nerve. Cranial nerve nine serves parts of the tongue and throat, including taste from the tongue's back third. Find the upper small nerve rootlets along the lateral medulla, below the hearing and balance nerve. Glosso means tongue; pharyngeal means throat. [confident] Remember: Nine connects tongue and throat."
+    "script": "[upbeat] Glossopharyngeal nerve. Cranial nerve nine serves parts of the tongue and throat, including taste from the tongue's back third. Find the upper small nerve rootlets along the lateral medulla, below the hearing and balance nerve. Glosso means tongue; pharyngeal means throat. [confident] Remember: Nine connects tongue and throat.",
+    "cranialNumeral": "IX"
   },
   {
     "id": "n75",
@@ -2864,7 +2873,8 @@
     ],
     "source": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/index.html",
     "sourceText": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Pages/12_1_1_intro_nervous.html",
-    "script": "[upbeat] Vagus nerve. Cranial nerve ten carries parasympathetic signals to thoracic and abdominal organs and serves the throat. Find rootlets along the lateral medulla below the glossopharyngeal nerve. Vagus means wandering. [confident] Remember: Ten wanders down to the organs."
+    "script": "[upbeat] Vagus nerve. Cranial nerve ten carries parasympathetic signals to thoracic and abdominal organs and serves the throat. Find rootlets along the lateral medulla below the glossopharyngeal nerve. Vagus means wandering. [confident] Remember: Ten wanders down to the organs.",
+    "cranialNumeral": "X"
   },
   {
     "id": "n76",
@@ -2904,7 +2914,8 @@
     ],
     "source": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/index.html",
     "sourceText": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Pages/12_1_1_intro_nervous.html",
-    "script": "[upbeat] Accessory nerve. Cranial nerve eleven controls the sternocleidomastoid and trapezius muscles. Look for the lower lateral rootlets and ascending spinal component beside the medulla. Accessory means additional. [confident] Remember: Eleven turns the head and shrugs the shoulders."
+    "script": "[upbeat] Accessory nerve. Cranial nerve eleven controls the sternocleidomastoid and trapezius muscles. Look for the lower lateral rootlets and ascending spinal component beside the medulla. Accessory means additional. [confident] Remember: Eleven turns the head and shrugs the shoulders.",
+    "cranialNumeral": "XI"
   },
   {
     "id": "n77",
@@ -2944,7 +2955,8 @@
     ],
     "source": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/index.html",
     "sourceText": "https://content.byui.edu/file/53352255-ee2f-4410-8f01-c72bde38944d/1/nervous-system-lab/Pages/12_1_1_intro_nervous.html",
-    "script": "[upbeat] Hypoglossal nerve. Cranial nerve twelve controls most tongue muscles. Find rootlets on the anterior-lateral medulla, closer to the midline than the vagus rootlets. Hypo means under; glossal refers to the tongue. [confident] Remember: Twelve turns the tongue."
+    "script": "[upbeat] Hypoglossal nerve. Cranial nerve twelve controls most tongue muscles. Find rootlets on the anterior-lateral medulla, closer to the midline than the vagus rootlets. Hypo means under; glossal refers to the tongue. [confident] Remember: Twelve turns the tongue.",
+    "cranialNumeral": "XII"
   },
   {
     "id": "n79",
@@ -5300,7 +5312,8 @@
     ],
     "source": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/index.html",
     "sourceText": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Pages/13_1_1_intro_special_senses.html",
-    "script": "[upbeat] Optic nerve. The nerve carrying visual signals from the retina out of the back of the eyeball. Find the thick bundle leaving the posterior globe. Optic refers to vision. [confident] Remember: The back cable carries the picture."
+    "script": "[upbeat] Optic nerve. The nerve carrying visual signals from the retina out of the back of the eyeball. Find the thick bundle leaving the posterior globe. Optic refers to vision. [confident] Remember: The back cable carries the picture.",
+    "cranialNumeral": "II"
   },
   {
     "id": "s49",
@@ -6539,7 +6552,8 @@
     ],
     "source": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/index.html",
     "sourceText": "https://content.byui.edu/file/a8fce727-c02c-4141-ae56-9d798f8eb48f/1/eyes-ears-lab/Pages/13_1_1_intro_special_senses.html",
-    "script": "[upbeat] Vestibulocochlear nerve. Cranial nerve eight carries hearing and balance signals from the inner ear toward the brain. Find the nerve bundle leaving the cochlea and vestibular structures. Vestibulo refers to balance; cochlear refers to hearing. [confident] Remember: Eight carries sound and balance."
+    "script": "[upbeat] Vestibulocochlear nerve. Cranial nerve eight carries hearing and balance signals from the inner ear toward the brain. Find the nerve bundle leaving the cochlea and vestibular structures. Vestibulo refers to balance; cochlear refers to hearing. [confident] Remember: Eight carries sound and balance.",
+    "cranialNumeral": "VIII"
   },
   {
     "id": "s75",

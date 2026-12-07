@@ -29,6 +29,8 @@ GitHub Pages uses a hash router, so study links open directly without server rou
 - `#/group/brain-wraps/quiz`
 - `#/review`
 
+Cranial nerve lessons, dropdown answers, feedback and results show Roman numerals I–XII (including optic and vestibulocochlear nerve views in the eye and ear groups). Spelling rounds use a separate Roman numeral field, which must be exact; the two-letter allowance applies only to the nerve name.
+
 Recognition uses a dropdown. Spelling accepts up to two inserted, deleted, or substituted letters after removing spaces, capitalization and punctuation. Another target's exact name is rejected even if close. Anatomical synonyms are explicitly listed. The checklist's spelling mistakes are mapped to standard names; “eardrum” is deliberately not an accepted answer for tympanic membrane.
 
 Progress is local to the browser and separate from Muscle Lab. It records recall attempts, not exam mastery. Missed-question retries retain the same image.

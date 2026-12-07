@@ -17,3 +17,12 @@ export function gradeSpelling(answer:string,target:{name:string;aliases?:string[
  const wrongName=others.some(other=>!accepted.some(n=>normalize(n)===normalize(other.name))&&[other.name,...other.aliases??[]].some(n=>normalize(n)===normalized));
  return {correct:!!normalized&&!wrongName&&edits<=2,edits,exact:edits===0,wrongName};
 }
+
+/** Roman numerals are an independent exact requirement, never part of letter-edit tolerance. */
+export function gradeAnswer(answer:string,numeral:string,target:{name:string;aliases?:string[];cranialNumeral?:string},others:{name:string;aliases?:string[]}[]=[]){
+ const stripNumeral=(name:string)=>name.replace(/^(?:XII|XI|IX|VIII|VII|VI|IV|III|II|X|V|I)\.?\s+/i,'');
+ const aliases=target.cranialNumeral?target.aliases?.map(stripNumeral):target.aliases;
+ const name=gradeSpelling(answer,{name:target.name,aliases},others);
+ const numeralCorrect=!target.cranialNumeral||numeral.trim().toUpperCase().replace(/\.$/,'')===target.cranialNumeral;
+ return {...name,nameCorrect:name.correct,numeralCorrect,correct:name.correct&&numeralCorrect,exact:name.exact&&numeralCorrect};
+}
